@@ -1,0 +1,66 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Environment variables — NEVER commit these
+.env
+.env.*
+.env.local
+.env.production
+server/.env
+server/.env.*
+rag-service/.env
+rag-service/.env.*
+# ...but DO keep the templates
+!.env.example
+!server/.env.example
+!rag-service/.env.example
+server/uploads/
+**/credentials.json
+*.pem
+*.key
+
+# Python (rag-service)
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# большие данные/БД — не исходники, не для git
+/data/
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+*.csv
+rag-service/logs/
+
+# старые бэкапы/мусор, копившиеся руками
+dist.bak*/
+backups/
+server_mongo_backup/
+*.bak
+*.bak-*
+*.bak.*
+*.pre-audit-*
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+server/grant_*.mjs

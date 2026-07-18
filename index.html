@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png" />
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/site.webmanifest" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="CiteX — научная электронная библиотека. 125 000+ статей, 265 журналов, AI-ассистент. Поиск, публикация и цитирование научных работ." />
+    <meta name="keywords" content="научные статьи, электронная библиотека, CiteX, публикации, журналы, открытый доступ, Open Access" />
+
+    <!-- OpenGraph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="CiteX — Научная Электронная Библиотека" />
+    <meta property="og:description" content="125 000+ научных статей, 265 журналов, AI-ассистент для поиска и анализа публикаций." />
+    <meta property="og:url" content="https://inlibrary.sbs" />
+    <meta property="og:site_name" content="CiteX" />
+    <meta property="og:locale" content="ru_RU" />
+    <meta property="og:locale:alternate" content="uz_UZ" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="CiteX — Научная Электронная Библиотека" />
+    <meta name="twitter:description" content="125 000+ научных статей, AI-ассистент, открытый доступ." />
+
+    <!-- OG Image -->
+    <meta property="og:image" content="https://inlibrary.sbs/android-chrome-192x192.png" />
+    <meta property="og:image:width" content="192" />
+    <meta property="og:image:height" content="192" />
+
+    <!-- Canonical + hreflang -->
+    <link rel="canonical" href="https://inlibrary.sbs" />
+    <link rel="alternate" hreflang="ru" href="https://inlibrary.sbs" />
+    <link rel="alternate" hreflang="uz" href="https://inlibrary.sbs" />
+    <link rel="alternate" hreflang="x-default" href="https://inlibrary.sbs" />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Organization",
+      "name": "CiteX",
+      "url": "https://inlibrary.sbs",
+      "logo": "https://inlibrary.sbs/android-chrome-192x192.png",
+      "description": "Научная электронная библиотека. 125 000+ статей, 265 журналов.",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "ул. Тепамасджид, 4",
+        "addressLocality": "Ташкент",
+        "addressCountry": "UZ",
+        "postalCode": "100164"
+      },
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "telephone": "+998990066110",
+        "email": "info@inscience.uz",
+        "contactType": "customer service"
+      },
+      "sameAs": [
+        "https://t.me/inlibrary_uz",
+        "https://instagram.com/inlibrary.uz",
+        "https://facebook.com/inlibrary.uz"
+      ]
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebSite",
+      "name": "CiteX",
+      "url": "https://inlibrary.sbs",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://inlibrary.sbs/search?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    }
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <title>CiteX — Научная Электронная Библиотека</title>
+
+    <!-- Brand swap по hostname: citex.uz → CiteX, иначе остаётся CiteX/InScience -->
+    <script>
+      (function () {
+        var H = location.hostname || '';
+        if (!H.includes('citex') && !H.includes('localhost')) return;
+        var origin = 'https://' + (H.includes('localhost') ? 'citex.uz' : H);
+        var brand = 'CiteX';
+        document.title = 'CiteX — Сервис цитирования и поиска научных работ';
+        document.documentElement.lang = 'ru';
+        // обновляем все meta/link с inlibrary.sbs → citex
+        function patchAttr(sel, attr) {
+          document.querySelectorAll(sel).forEach(function (el) {
+            var v = el.getAttribute(attr);
+            if (v) el.setAttribute(attr, v.replace(/https?:\/\/inlibrary\.sbs/g, origin)
+                                          .replace(/CiteX|InScience/g, brand));
+          });
+        }
+        patchAttr('meta[content]', 'content');
+        patchAttr('link[href]', 'href');
+        // favicon на citex-набор
+        ['/favicon-32x32.png', '/favicon-16x16.png', '/apple-touch-icon.png',
+         '/android-chrome-192x192.png'].forEach(function () {});
+        var icon32 = document.querySelector('link[sizes="32x32"]');
+        if (icon32) icon32.href = '/citex-icon-32.png';
+        var icon16 = document.querySelector('link[sizes="16x16"]');
+        if (icon16) icon16.href = '/citex-icon-16.png';
+        var apple = document.querySelector('link[rel="apple-touch-icon"]');
+        if (apple) apple.href = '/citex-icon-180.png';
+        // og:image
+        var ogImg = document.querySelector('meta[property="og:image"]');
+        if (ogImg) ogImg.content = origin + '/citex-og.png';
+        // JSON-LD — патчим текст всех ld+json
+        document.querySelectorAll('script[type="application/ld+json"]').forEach(function (s) {
+          s.textContent = s.textContent
+            .replace(/https?:\/\/inlibrary\.sbs/g, origin)
+            .replace(/CiteX|InScience/g, brand)
+            .replace(/info@inscience\.uz/g, 'info@citex.uz')
+            .replace(/inlibrary_uz/g, 'citex_uz')
+            .replace(/inlibrary\.uz/g, 'citex.uz');
+        });
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>
