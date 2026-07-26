@@ -1,0 +1,58 @@
+# Broad domain/concept corpus expansion — general-quality lift, NOT the eval query strings.
+# ~45 terms spanning the domains CiteX users ask about. Deliberately domain-level (not the
+# specific held-out sub-questions) so a held-out before/after measures a genuine general lift.
+# medicine — clinical
+cancer immunotherapy clinical outcomes survival
+cardiovascular disease prevention randomized trial
+type 2 diabetes management glycemic control
+hypertension treatment blood pressure outcomes
+stroke prevention anticoagulation
+obesity pharmacotherapy randomized controlled trial
+chronic kidney disease progression
+COPD asthma treatment outcomes
+depression anxiety treatment efficacy meta-analysis
+sepsis mortality intensive care
+# medicine — screening / diagnostics
+cancer screening effectiveness mortality reduction
+diagnostic accuracy sensitivity specificity systematic review
+vaccine effectiveness population cohort
+antimicrobial resistance surveillance mechanisms
+# epidemiology / public health
+air quality health outcomes cohort study
+water contamination human health exposure
+tobacco smoking disease risk cohort
+alcohol consumption health outcomes
+physical activity mortality dose response
+diet nutrition chronic disease risk
+climate change health impacts heat mortality
+# environment / earth
+microplastics environment human exposure
+pesticide exposure health effects
+renewable energy transition emissions
+biodiversity loss ecosystem services
+soil degradation agricultural productivity
+# economics / social
+minimum wage labor market employment
+remote work productivity firm performance
+education intervention learning outcomes randomized
+inequality income distribution mobility
+monetary policy inflation transmission
+# biology / biomedicine
+CRISPR gene editing therapeutic applications
+stem cell regenerative medicine
+microbiome human health disease
+protein structure prediction machine learning
+cancer genomics mutation driver
+# psychology / cognition
+replication reproducibility psychological science
+cognitive behavioral therapy meta-analysis
+child development early intervention
+# computer science / AI
+large language model evaluation benchmark
+deep learning medical imaging diagnosis
+federated learning privacy
+recommender systems algorithmic bias
+# methodology / meta-science
+systematic review methodology PRISMA
+research misconduct retraction integrity
+open science data sharing reproducibility
