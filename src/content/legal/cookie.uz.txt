@@ -1,0 +1,108 @@
+COOKIE FAYLLARI SIYOSATI
+
+Mazkur hujjat CiteX Foydalanuvchi kelishuvining ajralmas qismi hisoblanadi va ushbu hujjat bilan birgalikda talqin etiladi.
+
+Mazkur Siyosatda ta’riflanmagan atamalar Foydalanuvchi kelishuvi va uning ajralmas qismi hisoblangan boshqa hujjatlarda ularga berilgan ma’noda qo‘llaniladi.
+
+1. UMUMIY QOIDALAR
+
+1.1. Mazkur Cookie fayllari siyosati (keyingi o‘rinlarda — «Siyosat») «CITEX.UZ» veb-saytida, CiteX mobil va kompyuter ilovalarida (keyingi o‘rinlarda — «Servis») «IN SCIENCE» MChJ (keyingi o‘rinlarda — «Operator») tomonidan qo‘llaniladigan cookie fayllari, brauzerning lokal saqlash texnologiyalari, piksel teglari, dasturiy ta’minotni ishlab chiqish vositalari (SDK), texnik jurnallar va boshqa shunga o‘xshash texnologiyalardan (keyingi o‘rinlarda birgalikda — «cookie fayllari») foydalanish tartibini belgilaydi.
+
+1.2. Mutlaqo zarur texnologiyalar Servisning asosiy ishlashini ta’minlaydi va Foydalanuvchining alohida roziligisiz qo‘llaniladi, chunki ularsiz Servisning to‘g‘ri ishlashi obyektiv ravishda imkonsiz. Texnologiyalarning barcha boshqa toifalari faqat Foydalanuvchining roziligi mazkur Siyosatda belgilangan tartibda olinganidan keyin qo‘llaniladi.
+
+1.4. Servisdan foydalanish va rozilikni boshqarish banneri bilan o‘zaro aloqa qilish orqali Foydalanuvchi mazkur Siyosat bilan tanishganini tasdiqlaydi.
+
+Majburiy bo‘lmagan cookie fayllaridan foydalanishni rad etish Servisning asosiy funksiyalaridan foydalanishga to‘sqinlik qilmaydi, biroq uning ayrim imkoniyatlarini cheklashi mumkin.
+
+2. QO‘LLANILADIGAN TEXNOLOGIYALAR TOIFALARI
+
+2.1. Operator cookie fayllarining bir nechta toifalaridan foydalanadi, ularning har biri o‘z maqsadi va foydalanish tartibiga ega:
+
+Mutlaqo zarur cookie fayllari sessiya va avtorizatsiyani saqlash, xavfsizlikni ta’minlash (masalan, CSRF-hujumlaridan himoya qilish), yuklamani muvozanatlash, shuningdek cookie fayllaridan foydalanishga berilgan rozilik holatini saqlash uchun qo‘llaniladi. Ushbu fayllar doimo qo‘llaniladi va Foydalanuvchining alohida roziligini talab qilmaydi;
+
+Funksional cookie fayllari interfeys tili, hudud, shaxsiy ko‘rsatish sozlamalari va Foydalanuvchining boshqa afzalliklarini eslab qolish uchun mo‘ljallangan. Ular rozilik asosida qo‘llaniladi, muayyan funksiya Servisning ishlashi uchun obyektiv ravishda zarur bo‘lgan hollar bundan mustasno;
+
+Analitik cookie fayllari Servisdan foydalanish to‘g‘risidagi shaxssizlantirilgan statistik ma’lumotlarni yig‘ish, uning samaradorligini baholash, xatolar va nosozliklarni aniqlash uchun qo‘llaniladi. Bunday fayllar faqat Foydalanuvchining roziligi olinganidan keyin qo‘llaniladi;
+
+Marketing (reklama) cookie fayllari reklama materiallarini shaxsiylashtirish, reklama kampaniyalari samaradorligini o‘lchash va retargeting uchun xizmat qiladi. Ulardan faqat Foydalanuvchining alohida va aniq ifodalangan roziligi mavjud bo‘lganda foydalanish mumkin.
+
+2.1. Mutlaqo zarur cookie fayllari Servisning ishlashi uchun texnik jihatdan zarurligi sababli Foydalanuvchining roziligini olishni talab qilmaydi. Boshqa barcha toifalar Operator tomonidan Foydalanuvchining roziligi asosida qo‘llaniladi.
+
+3. COOKIE FAYLLARIDAN FOYDALANISHGA ROZILIKNI BOSHQARISH
+
+5.1. Servisga birinchi marta kirilganda yoki mazkur Siyosatga muhim o‘zgartirish kiritilganidan keyin Foydalanuvchiga rozilikni boshqarish banneri ko‘rsatiladi. Ushbu banner quyidagi imkoniyatlarni beradi:
+
+majburiy bo‘lmagan cookie fayllarining barcha toifalarini bitta harakat bilan qabul qilish;
+
+majburiy bo‘lmagan barcha toifalarni bitta harakat bilan rad etish;
+
+rozilik berishdan oldin har bir alohida toifa (funksional, analitik va marketing) bo‘yicha rozilik sozlamalarini belgilash.
+
+3.2. «Qabul qilish» va «Rad etish» tugmalari joylashuvi, o‘lchami va ko‘rinish darajasi bo‘yicha teng bo‘lishi kerak; interfeys Foydalanuvchini majburiy bo‘lmagan toifalarni qabul qilishga undamasligi (dark pattern), shu jumladan rozilik tugmasini alohida ko‘rsatish va/yoki rad etish tugmasini ichki menyuda yashirish orqali ta’sir ko‘rsatmasligi lozim.
+
+Majburiy bo‘lmagan cookie fayllari toifalari Foydalanuvchining aniq ifodalangan roziligi olinmaguniga qadar sukut bo‘yicha o‘chirilgan holatda bo‘ladi.
+
+3.3. Foydalanuvchi avval qilgan tanlovini istalgan vaqtda doimiy mavjud havola yoki Servis interfeysidagi «Cookie sozlamalari» bo‘limi orqali o‘zgartirishga haqli.
+
+Sozlamalardagi o‘zgarish darhol kuchga kiradi va Servisdan keyingi foydalanishga tatbiq etiladi. Rozilik qaytarib olinguniga qadar o‘rnatilgan cookie fayllari texnik jihatdan asoslangan oqilona muddatda o‘chiriladi yoki faolsizlantiriladi.
+
+3.4. Operator berilgan yoki rad etilgan rozilik to‘g‘risidagi quyidagi ma’lumotlarni saqlaydi: banner bilan o‘zaro aloqa qilingan sana va vaqt; o‘zaro aloqa paytida amalda bo‘lgan banner va mazkur Siyosat matnining versiyasi; rozilik berilgan toifalar ro‘yxati; Foydalanuvchi yoki qurilmaning texnik identifikatori.
+
+Mazkur ma’lumotlar olingan rozilikning mavjudligi va mazmunini tasdiqlash maqsadida ushbu Siyosatning 8-bo‘limida ko‘rsatilgan muddat davomida saqlanadi.
+
+4. BRAUZER VA QURILMA SOZLAMALARI ORQALI BOSHQARISH
+
+4.1. Servisdagi rozilikni boshqarish banneridan tashqari, Foydalanuvchi cookie fayllarini bevosita o‘z brauzeri yoki qurilma operatsion tizimi sozlamalari orqali boshqarishga, shu jumladan ularni bloklashga, cheklashga yoki ilgari o‘rnatilgan fayllarni o‘chirishga haqli.
+
+Mutlaqo zarur cookie fayllarini bloklash Akkauntga kirish, ish natijalarini saqlash va Servisning boshqa asosiy funksiyalaridan foydalanishni imkonsiz qilishi mumkin.
+
+4.2. Foydalanuvchi brauzer sozlamalari, qoida tariqasida, mobil SDK dasturiy identifikatorlari va server jurnallaridagi yozuvlarni to‘liq o‘chirib qo‘yish imkonini bermasligini hisobga olishi lozim. Bunday texnologiyalarni boshqarish uchun Servisdagi «Cookie sozlamalari» panelidan foydalanish tavsiya etiladi.
+
+4.3. Zamonaviy brauzerlarning aksariyati uchinchi tomon (third-party) cookie fayllarini cheklash rejimini yoki Global Privacy Control / «Kuzatmaslik» (Do Not Track) funksiyasini qo‘llab-quvvatlaydi. Operator bunday sozlamalarni tegishli brauzer va qo‘llaniladigan uchinchi tomon texnologiyalari texnik jihatdan qo‘llab-quvvatlaydigan doirada hisobga oladi.
+
+5. MA’LUMOTLARNI TRANSCHEGARAVIY UZATISH
+
+5.1. Operator uchinchi tomon cookie fayllari yetkazib beruvchilarini Servisga integratsiya qilishdan oldin tekshiradi va Foydalanuvchining roziligi olinmaguniga qadar majburiy bo‘lmagan kuzatuv texnologiyalarini faollashtirmaydi.
+
+5.2. Xorijiy yetkazib beruvchilar tomonidan taqdim etiladigan uchinchi tomon texnologiyalaridan foydalanish cookie fayllari orqali to‘planadigan ma’lumotlarning (shu jumladan texnik identifikatorlar va Foydalanuvchining faolligi to‘g‘risidagi ma’lumotlarning) transchegaraviy uzatilishiga olib kelishi mumkin.
+
+5.3. Bunday uzatish CiteX Maxfiylik siyosatining shaxsga doir ma’lumotlarni transchegaraviy uzatish bo‘limi talablariga rioya etilgan holda, shu jumladan Foydalanuvchining shaxsga doir ma’lumotlarni qayta ishlash va transchegaraviy uzatishga alohida roziligini olish orqali amalga oshiriladi.
+
+6. SAQLASH MUDDATLARI
+
+6.1. Sessiya cookie fayllari Servisdan foydalanish sessiyasi tugagandan keyin (brauzer yoki ilova yopilganda) avtomatik ravishda o‘chiriladi.
+
+6.2. Doimiy cookie fayllari Foydalanuvchi qurilmasida ko‘rsatilgan maqsadga erishish uchun obyektiv ravishda zarur bo‘lgan muddatdan ortiq saqlanmaydi.
+
+Ushbu muddat tugagandan so‘ng cookie fayli avtomatik ravishda amal qilishdan to‘xtaydi yoki Foydalanuvchi qayta rozilik berganidan keyin yangilanadi.
+
+6.3. Foydalanuvchi roziligining mavjudligi va mazmuni to‘g‘risidagi ma’lumotlar Operator tomonidan Foydalanuvchi kelishuvi amal qiladigan muddat davomida, shuningdek u bekor qilinganidan keyin da’vo muddati davomida tegishli cookie fayllari toifalarini qo‘llash qonuniyligini tasdiqlash maqsadida saqlanadi.
+
+7. YAKUNIY QOIDALAR
+
+7.1. Operator mazkur Siyosatga, shu jumladan yangi kuzatuv texnologiyalarini ulash, ularning maqsadini o‘zgartirish yoki O‘zbekiston Respublikasi qonunchiligi talablarining o‘zgarishi munosabati bilan o‘zgartirishlar kiritishga haqli. Siyosatning amaldagi tahriri kuchga kirish sanasi ko‘rsatilgan holda Servisda e’lon qilinadi.
+
+7.2. Agar o‘zgartirishlar Foydalanuvchining roziligini talab qiladigan cookie fayllari toifalariga taalluqli bo‘lsa yoki ma’lumotlarni oluvchilar ro‘yxatini kengaytirsa, Operator rozilikni boshqarish bannerini qayta ko‘rsatadi va tegishli texnologiyalarni qo‘llashdan oldin yangi shartlar asosida Foydalanuvchining roziligini so‘raydi.
+
+7.3. O‘zgartirishlar kuchga kirganidan keyin Servisdan foydalanishni davom ettirish qonunchilikka muvofiq alohida rozilik olish talab etilmaydigan qismda Foydalanuvchining mazkur Siyosatning yangi tahririga roziligini anglatadi.
+
+7.4. Mazkur Siyosat bo‘yicha barcha nizolar O‘zbekiston Respublikasi qonunchiligiga muvofiq hal etiladi.
+
+8. OPERATOR REKVIZITLARI
+
+  ----------------------------------------------------------------------------------------------------------------
+  OPERATOR
+  «IN SCIENCE» MChJ
+  ------------------------------------------------------------------------------------------------------------- --
+  Manzil: Toshkent shahri, Mirzo Ulug‘bek tumani, Navnihol mahallasi, Navnihol MFY, Tepamasjid ko‘chasi, 4-uy
+
+  STIR 307595007
+  IFUT 58140
+
+  h/r 20208000305258050001
+  «O‘zsanoatqurilishbank» ATB Toshkent mintaqaviy filiali, Toshkent, O‘zbekiston
+  MFO 00440
+
+  Email: info@inscience.uz
+  tel.: +998 99 006 61 10
+  ----------------------------------------------------------------------------------------------------------------

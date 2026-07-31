@@ -1,0 +1,99 @@
+COOKIE POLICY
+
+This document forms an integral part of the CiteX User Agreement and shall be construed together with that document.
+
+Terms not defined in this Policy shall have the meanings assigned to them in the User Agreement and other documents forming an integral part thereof.
+
+1. GENERAL PROVISIONS
+
+1.1. This Cookie Policy (the "Policy") governs the use of cookies, browser local storage technologies, pixel tags, software development kits (SDKs), technical logs and other similar technologies (collectively, "Cookies") on the website "CITEX.UZ" and in the CiteX mobile and desktop applications (the "Service") by IN SCIENCE LLC (the "Operator").
+
+1.2. Strictly necessary technologies enable the basic operation of the Service and are used without separate User consent because the proper functioning of the Service is objectively impossible without them. All other categories of technologies are used only after the User's consent has been obtained in accordance with this Policy.
+
+1.4. By using the Service and interacting with the consent management banner, the User confirms that they have read this Policy. Refusal to use optional Cookies shall not prevent access to the basic functionality of the Service, but may limit certain features.
+
+2. CATEGORIES OF TECHNOLOGIES USED
+
+2.1. The Operator uses several categories of Cookies, each of which has its own purpose and conditions of use:
+
+  • Strictly Necessary Cookies are used to maintain sessions and authentication, ensure security (including protection against CSRF attacks), balance loads, and store the User's Cookie consent status. These Cookies are always active and do not require separate User consent;
+
+  • Functional Cookies are used to remember the interface language, region, display preferences and other User settings. They are used on the basis of consent, except where a particular function is objectively necessary for the operation of the Service;
+
+  • Analytics Cookies are used to collect anonymised statistics on the use of the Service, assess its performance, and diagnose errors and failures. Such Cookies are used only after obtaining the User's consent;
+
+  • Marketing (Advertising) Cookies are used to personalise advertising materials, measure the effectiveness of advertising campaigns and conduct retargeting. They may be used only with the User's separate and explicit consent.
+
+2.1. Strictly Necessary Cookies do not require the User's consent because they are technically necessary for the operation of the Service. All other categories are used by the Operator on the basis of the User's consent.
+
+3. MANAGEMENT OF CONSENT TO THE USE OF COOKIES
+
+5.1. When the User first visits the Service, or after a material amendment to this Policy, a consent management banner is displayed, allowing the User to:
+
+  • accept all optional categories of Cookies in a single action;
+
+  • reject all optional categories in a single action;
+
+  • configure consent separately for each category (Functional, Analytics and Marketing) before giving consent.
+
+3.2. The "Accept" and "Reject" buttons shall be equivalent in placement, size and visual prominence. The interface shall not use a dark pattern to steer the User towards accepting optional categories, including by visually emphasising the consent button and/or hiding the refusal button in a submenu. Optional Cookie categories shall be disabled by default until the User gives explicit consent.
+
+3.3. The User may change their previous selection at any time through a permanently accessible link or the "Cookie Settings" section in the Service interface. Any change shall take effect immediately and apply to subsequent use of the Service. Cookies installed before consent was withdrawn shall be deleted or deactivated within a reasonable period determined by technical requirements.
+
+3.4. The Operator records the following information concerning consent given or refused: the date and time of interaction with the banner; the version of the banner and this Policy in force at the time of interaction; the categories for which consent was given; and the technical identifier of the User or device. This information is retained to evidence the fact and content of the consent obtained for the period specified in Section 8 of this Policy.
+
+4. MANAGEMENT THROUGH BROWSER AND DEVICE SETTINGS
+
+4.1. In addition to the consent management banner available through the Service, the User may manage Cookies directly through their browser or device operating-system settings, including by blocking, restricting or deleting previously installed Cookies. Blocking Strictly Necessary Cookies may make it impossible to sign in to the Account, save work results or use other key features of the Service.
+
+4.2. The User should be aware that browser settings generally do not allow all technologies, mobile SDK software identifiers and server-log entries to be disabled. To manage such technologies, the User is advised to use the "Cookie Settings" panel within the Service.
+
+4.3. Most modern browsers support restrictions on third-party Cookies or the Global Privacy Control / "Do Not Track" function. The Operator takes such settings into account to the extent technically supported by the relevant browser and the third-party technologies used.
+
+5. CROSS-BORDER DATA TRANSFERS
+
+5.1. The Operator reviews third-party Cookie providers before integrating them into the Service and does not activate optional tracking technologies until the User's consent has been obtained.
+
+5.2. The use of third-party technologies provided by foreign providers may involve the cross-border transfer of data collected through Cookies, including technical identifiers and information about the User's activity.
+
+5.3. Such transfer shall be carried out in compliance with the provisions of the CiteX Privacy Policy governing cross-border transfers of personal data, including the obtaining of the User's separate consent to the processing and cross-border transfer of personal data.
+
+6. RETENTION PERIODS
+
+6.1. Session Cookies are automatically deleted at the end of the Service session, including when the browser or application is closed.
+
+6.2. Persistent Cookies are stored on the User's device for no longer than is objectively necessary to achieve the stated purpose. Upon expiry of that period, the Cookie shall automatically expire or be renewed only after the User provides consent again.
+
+6.3. Information evidencing the fact and content of the User's consent is retained by the Operator for the term of the User Agreement and for the applicable limitation period after its termination, in order to demonstrate the lawful use of the relevant categories of Cookies.
+
+7. FINAL PROVISIONS
+
+7.1. The Operator may amend this Policy, including in connection with the introduction of new tracking technologies, changes to their purpose, or amendments to the laws of the Republic of Uzbekistan. The current version shall be published through the Service together with its effective date.
+
+7.2. Where amendments affect categories of Cookies that require the User's consent or expand the list of data recipients, the Operator shall display the consent management banner again and obtain the User's consent under the revised terms before activating the relevant technologies.
+
+7.3. Continued use of the Service after the amendments take effect shall constitute the User's acceptance of the revised version of this Policy to the extent that applicable law does not require separate consent.
+
+7.4. Any disputes arising under this Policy shall be resolved in accordance with the laws of the Republic of Uzbekistan.
+
+8. OPERATOR DETAILS
+
+OPERATOR
+
+IN SCIENCE LLC
+
+Address: 4 Tepamasjid Street, Navnihol MFY, Mirzo-Ulugbek District, Tashkent, Uzbekistan
+
+Taxpayer Identification Number (TIN): 307595007
+
+OKED: 58140
+
+Account No.: 20208000305258050001
+
+Tashkent Regional Branch of JSCB O‘zsanoatqurilishbank, Tashkent, Uzbekistan
+
+MFO: 00440
+
+Email: info@inscience.uz
+
+Tel.: +998 99 006 61 10

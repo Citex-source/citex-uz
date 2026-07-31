@@ -1,0 +1,271 @@
+MAXFIYLIK SIYOSATI
+
+Mazkur Maxfiylik siyosati CiteX Foydalanuvchi kelishuvining ajralmas qismi hisoblanadi va ushbu hujjat bilan birgalikda talqin qilinadi.
+
+1. UMUMIY QOIDALAR
+
+1.1. Mazkur Maxfiylik siyosati (keyingi o‘rinlarda — «Siyosat») «IN SCIENCE» mas’uliyati cheklangan jamiyati (keyingi o‘rinlarda — «Operator») tomonidan «CITEX.UZ» veb-sayti, mobil ilovalar, API va CiteX’ning boshqa servislaridan (keyingi o‘rinlarda — «Servis») foydalanish jarayonida jismoniy shaxslarning shaxsiy ma’lumotlarini qayta ishlash tartibi va shartlarini belgilaydi.
+
+1.2. Siyosat CiteX Foydalanuvchi kelishuvining (keyingi o‘rinlarda — «Kelishuv») ajralmas qismi hisoblanadi hamda Foydalanuvchi kelishuvida nazarda tutilgan Operator majburiyatlarini bajarish maqsadida ishlab chiqilgan.
+
+1.3. Mazkur Siyosat CiteX Servis uchun mavjud bo‘lgan manbalar asosida Javoblarni shakllantirish uchun qidiruv, ma’lumotlarni ajratib olish, mashinaviy o‘qitish va generativ sun’iy intellekt texnologiyalaridan foydalanadigan axborot-tahliliy tizim ekanligi inobatga olingan holda tayyorlangan. Servisning bunday xususiyati Foydalanuvchining So‘rovlarida mavjud bo‘lgan shaxsiy ma’lumotlarni qayta ishlashning o‘ziga xos jihatlarini belgilaydi.
+
+1.4. Operator tomonidan shaxsiy ma’lumotlarni qayta ishlash quyidagi prinsiplarga asoslanadi:
+
+  • inson va fuqaroning konstitutsiyaviy huquq va erkinliklariga rioya etish;
+
+  • shaxsiy ma’lumotlarni qayta ishlash maqsadlari va usullarining qonuniyligi;
+
+  • shaxsiy ma’lumotlarning aniqligi va ishonchliligi;
+
+  • shaxsiy ma’lumotlarning maxfiyligi va himoyalanganligi;
+
+  • subyektlar, mulkdorlar va operatorlar huquqlarining tengligi hamda qayta ishlashni aniq, oldindan belgilangan va qonuniy maqsadlarga erishish bilan cheklash;
+
+  • bir-biriga nomuvofiq maqsadlar uchun yaratilgan shaxsiy ma’lumotlar bazalarini birlashtirishga yo‘l qo‘ymaslik;
+
+  • qayta ishlanadigan ma’lumotlar hajmi va xususiyatining e’lon qilingan qayta ishlash maqsadlariga muvofiqligi (ma’lumotlarni minimallashtirish).
+
+1.5. Servisdan foydalanish, o‘z shaxsiy ma’lumotlarini taqdim etish va/yoki rozilikni bildiruvchi alohida belgini qo‘yish orqali Foydalanuvchi mazkur Siyosat bilan tanishganini tasdiqlaydi hamda unda bayon etilgan shartlarda shaxsiy ma’lumotlarini qayta ishlashga rozilik beradi. Foydalanuvchi Siyosat shartlariga rozi bo‘lmagan taqdirda, Servisdan foydalanishni to‘xtatishi va shaxsiy ma’lumotlarini taqdim etishdan tiyilishi shart.
+
+1.6. Mazkur Maxfiylik siyosatida quyidagi atamalardan foydalaniladi:
+
+  • shaxsiy ma’lumotlar — muayyan jismoniy shaxsga taalluqli yoki uni identifikatsiya qilish imkonini beradigan, elektron, qog‘oz va (yoki) boshqa moddiy tashuvchida qayd etilgan axborot;
+
+  • shaxsiy ma’lumotlar subyekti (subyekt) — shaxsiy ma’lumotlar taalluqli bo‘lgan jismoniy shaxs;
+
+  • shaxsiy ma’lumotlar bazasi — tarkibida shaxsiy ma’lumotlar mavjud bo‘lgan axborot tizimi ko‘rinishidagi ma’lumotlar bazasi;
+
+  • shaxsiy ma’lumotlarni qayta ishlash — shaxsiy ma’lumotlarni yig‘ish, tizimlashtirish, saqlash, o‘zgartirish, to‘ldirish, foydalanish, taqdim etish, tarqatish, uzatish, shaxssizlantirish va yo‘q qilish bo‘yicha bir yoki bir nechta harakatlarni amalga oshirish;
+
+  • shaxsiy ma’lumotlar bazasi operatori (operator) — shaxsiy ma’lumotlarni qayta ishlashni amalga oshiruvchi davlat organi, jismoniy va (yoki) yuridik shaxs;
+
+  • shaxsiy ma’lumotlar bazasi mulkdori (mulkdor) — shaxsiy ma’lumotlar bazasiga egalik qilish, undan foydalanish va uni tasarruf etish huquqiga ega bo‘lgan davlat organi, jismoniy va (yoki) yuridik shaxs;
+
+  • uchinchi shaxs — subyekt, mulkdor va (yoki) operator hisoblanmaydigan, biroq ular bilan shaxsiy ma’lumotlarni qayta ishlashga oid holatlar yoki munosabatlar orqali bog‘liq bo‘lgan har qanday shaxs.
+
+2. SHAXSIY MA’LUMOTLAR BAZASINING MANBALARI VA RO‘YXATDAN O‘TKAZILISHI
+
+2.1. Foydalanuvchining shaxsiy ma’lumotlari Operatorga turli manbalar va shakllarda kelib tushishi mumkin, jumladan:
+
+  • bevosita Foydalanuvchidan — ro‘yxatdan o‘tish shakllarini to‘ldirish, Hisob qaydnomasini yaratish, Servis funksiyalaridan foydalanish va o‘z tashabbusi bilan axborot taqdim etish vaqtida;
+
+  • avtomatik ravishda — Servisdan foydalanish jarayonida Foydalanuvchi qurilmasining texnik vositalari va dasturiy ta’minoti orqali (cookie-fayllar haqidagi ma’lumotlar, IP-manzil, brauzer parametrlari, qurilmaning texnik xususiyatlari haqidagi ma’lumotlar);
+
+  • korporativ mijozdan (ish beruvchidan) — Foydalanuvchi Servisga ish beruvchi yoki boshqa yuridik shaxs tomonidan yaratilgan va boshqariladigan korporativ Hisob qaydnomasi orqali kirish huquqini olgan hollarda;
+
+  • Servisning ishlashini ta’minlash, hisob-kitoblarni amalga oshirish, tranzaksiyalarni qayta ishlash yoki qo‘shimcha xizmatlar ko‘rsatish uchun Operator jalb qiladigan to‘lov va texnik pudratchilardan;
+
+  • ochiq manbalardan — Servis tomonidan Javoblarni yaratish va Foydalanuvchiga axborot taqdim etish uchun foydalaniladigan ma’lumotlar korpusini shakllantiruvchi qismida.
+
+Shaxsiy ma’lumotlar uchinchi shaxslardan, xususan o‘z xodimi uchun Hisob qaydnomasini rasmiylashtirgan korporativ mijozdan olinganda, Operator uchinchi shaxs ma’lumotlarni uzatish uchun qonuniy asoslarga ega ekanligini, shuningdek qo‘llaniladigan qonunchilikka muvofiq talab etilgan hollarda shaxsiy ma’lumotlar subyektining barcha zarur roziliklarini olganligini nazarda tutadi.
+
+2.2. Operator tomonidan Servis faoliyati munosabati bilan shakllantiriladigan shaxsiy ma’lumotlar bazalari, qonunchilikda muayyan toifadagi bazalar uchun bunday majburiyat nazarda tutilmagan hollar bundan mustasno, ularni amalda ishlatish boshlanishidan oldin O‘zbekiston Respublikasi qonunchiligida belgilangan tartibda shaxsiy ma’lumotlar bazalarining tegishli davlat reyestrida hisobga olinishi (ro‘yxatdan o‘tkazilishi) lozim.
+
+2.3. Operator Foydalanuvchining quyidagi shaxsiy ma’lumotlarini qayta ishlashga haqli:
+
+  • ismi, taxallusi yoki hisob qaydnomasi nomi;
+
+  • elektron pochta manzili va/yoki telefon raqami;
+
+  • tashkilot va lavozim haqidagi ma’lumotlar (korporativ Tarifdan foydalanilganda);
+
+  • interfeys tili va Hisob qaydnomasi sozlamalari; Hisob qaydnomasining noyob identifikatori;
+
+  • parol xeshi (Operator parolni ochiq ko‘rinishda saqlamaydi);
+
+  • sessiya va yangilash tokenlari, qurilma identifikatorlari;
+
+  • Hisob qaydnomasiga kirish sanalari, vaqti va usullari, kirishni tiklash tarixi haqidagi ma’lumotlar;
+
+  • So‘rovlar mazmuni, Servis bilan muloqotlar tarixi va shakllantirilgan Javoblar;
+
+  • fikr-mulohazalar, Javoblar sifatiga berilgan baholar va Javob mazmuniga oid shikoyatlar;
+
+  • yuklangan hujjatlar, tasvirlar, bibliografik yozuvlar va Foydalanuvchining o‘z tashabbusiga ko‘ra bunday materiallarda mavjud bo‘lgan har qanday shaxsiy ma’lumotlar;
+
+  • to‘lov operatsiyasining holati, summasi, tarifi, sanasi va identifikatori haqidagi ma’lumotlar (to‘lov kartalarining to‘liq rekvizitlari Operator tomonidan saqlanmaydi va to‘lov agregatori tomonidan mustaqil qayta ishlanadi);
+
+  • IP-manzil, qurilma, brauzer, operatsion tizim, cookie-fayllar va o‘xshash texnologiyalar haqidagi ma’lumotlar, xatolar jurnallari va axborot xavfsizligi hodisalari jurnallari;
+
+  • texnik yordam xizmatiga yuborilgan murojaatlar ma’lumotlari.
+
+2.4. Servis shaxsiy ma’lumotlarning maxsus toifalarini, jumladan irqiy yoki milliy mansublik, siyosiy qarashlar, diniy yoki boshqa e’tiqodlar, sog‘liq holati, intim hayot, shuningdek biometrik va genetik ma’lumotlarni maqsadli yig‘ish uchun mo‘ljallanmagan. Foydalanuvchiga qonuniy asos va Servisdan foydalanish maqsadlari uchun zarurat bo‘lmagan taqdirda bunday ma’lumotlarni So‘rovlarda va yuklanadigan hujjatlarda qasddan uzatish taqiqlanadi.
+
+2.5. Agar bunday ma’lumotlar Foydalanuvchi kontenti tarkibida Operatorga baribir uzatilgan bo‘lsa, Operator ularni muayyan So‘rov bo‘yicha Servis funksiyalarini taqdim etish uchun zarur bo‘lgan hajmda va muddat davomida, kuchaytirilgan himoya choralarini qo‘llagan holda qayta ishlaydi. Bunday ma’lumotlarni uzatishning qonuniyligi uchun javobgarlik O‘zbekiston Respublikasi qonunchiligi, Maxfiylik siyosati va Foydalanuvchi kelishuviga muvofiq Foydalanuvchi zimmasida bo‘ladi.
+
+3. SHAXSIY MA’LUMOTLARNI QAYTA ISHLASH MAQSADLARI VA ASOSLARI
+
+3.1. Shaxsiy ma’lumotlarni qayta ishlash quyidagi huquqiy asoslarda amalga oshiriladi:
+
+  • shaxsiy ma’lumotlar subyektining roziligi;
+
+  • Foydalanuvchi taraf bo‘lgan Kelishuvni bajarish zarurati;
+
+  • O‘zbekiston Respublikasi qonunchiligida nazarda tutilgan majburiyatni bajarish zarurati;
+
+  • bunda shaxsiy ma’lumotlar subyektining huquq va erkinliklari buzilmasligi sharti bilan Operator yoki uchinchi shaxslarning huquqlari va qonuniy manfaatlarini amalga oshirish zarurati.
+
+3.2. Shaxsiy ma’lumotlar quyidagi maqsadlarda qayta ishlanadi:
+
+  • Foydalanuvchini ro‘yxatdan o‘tkazish va Hisob qaydnomasini yaratish, Servisga kirishda identifikatsiya va autentifikatsiya qilish;
+
+  • Kelishuvni tuzish va bajarish, tanlangan Tarifga muvofiq Servis funksiyalaridan foydalanish imkonini taqdim etish;
+
+  • So‘rovlarni qayta ishlash va Javoblarni shakllantirish, shu jumladan tashqi AI-provayderlarga murojaat qilish;
+
+  • Servisdan uzluksiz foydalanishni ta’minlash uchun muloqotlar tarixi va Foydalanuvchi sozlamalarini saqlash;
+
+  • hisob-kitoblarni amalga oshirish, hisob-fakturalarni rasmiylashtirish, buxgalteriya va soliq hisobini yuritish;
+
+  • Servisning axborot xavfsizligini ta’minlash, firibgarlik va suiiste’molliklarning oldini olish, hodisalarga munosabat bildirish;
+
+  • texnik yordam ko‘rsatish va Foydalanuvchilarning murojaatlarini qayta ishlash;
+
+  • qidiruv, reytinglash, iqtiboslarni Manbalar bilan moslashtirish algoritmlari ishining sifatini, korpus qamrovining to‘liqligini, miqdoriy ma’lumotlarni ajratib olish aniqligini va Javoblarning til sifatini yaxshilash;
+
+  • O‘zbekiston Respublikasi qonunchiligida nazarda tutilgan majburiyatlarni bajarish, shu jumladan vakolatli davlat organlarining qonuniy so‘rovlariga javob berish;
+
+  • shaxssizlantirilgan statistik va tahliliy ma’lumotlarni qayta ishlash;
+
+  • axborot va marketing xabarlarini yuborish — faqat Foydalanuvchining istalgan vaqtda qaytarib olishi mumkin bo‘lgan alohida roziligi mavjud bo‘lganda.
+
+3.3. Foydalanuvchining rozilikni qaytarib olishi rozilik qaytarib olingunga qadar amalga oshirilgan qayta ishlashning qonuniyligiga ta’sir qilmaydi va boshqa qonuniy asosda davom ettiriladigan shaxsiy ma’lumotlarni qayta ishlashni to‘xtatmaydi (xususan, soliq va buxgalteriya qonunchiligida nazarda tutilgan hujjatlarni saqlash majburiyatlarini bajarish maqsadida).
+
+4. JAVOBLARNI SHAKLLANTIRISH JARAYONIDA MA’LUMOTLARNI QAYTA ISHLASH
+
+4.1. Javobni shakllantirish uchun Operator tashqi til modellari va generativ sun’iy intellekt yetkazib beruvchilarini, bulutli hisoblash infratuzilmasi provayderlarini, ma’lumotlarning vektorli tasvirini yaratish servislarini, qidiruv natijalarini reytinglash va qayta reytinglash servislarini, shuningdek sifat va xavfsizlikni monitoring qilish tizimlarini (keyingi o‘rinlarda birgalikda — «AI-provayderlar») jalb etishga haqli.
+
+4.2. AI-provayderlarga Javobni shakllantirish uchun zarur bo‘lgan minimal hajmdagi ma’lumotlar: So‘rov mazmuni, Manbalarning tegishli bo‘laklari, texnik ko‘rsatmalar (tizim promptlari) va operatsiya identifikatori uzatiladi. Foydalanuvchining bevosita identifikatori, aloqa ma’lumotlari va boshqa hisob ma’lumotlari AI-provayderga faqat funksional imkoniyatlarni ta’minlash uchun texnik jihatdan zarur bo‘lgan hollarda uzatiladi.
+
+4.3. Operator AI-provayderlarni tanlash va ular bilan integratsiyani sozlashda uzatilgan So‘rov ma’lumotlari yetkazib beruvchi tomonidan uning umumfoydalanishdagi (ommaviy) modellarini qo‘shimcha o‘qitish uchun ishlatilmaydigan API kirish rejimlariga ustuvorlik beradi hamda texnik va tijorat jihatidan imkon bo‘lgan hollarda tegishli kafolatlarni AI-provayder bilan tuziladigan shartnomada mustahkamlaydi.
+
+4.4. AI-provayderlar bilan o‘zaro hamkorlik Foydalanuvchi kelishuvida shakllantiriladigan Javoblarning xususiyati va cheklovlari bo‘yicha belgilangan qoidalarni almashtirmaydi. AI-provayder tomonidan So‘rovni qayta ishlash natijasi avtomatlashtirilgan xususiyatga ega bo‘lib, Foydalanuvchi tomonidan Foydalanuvchi kelishuvida bayon etilgan cheklovlar hisobga olingan holda qo‘llanilishi lozim.
+
+4.5. AI-provayderlardan tashqari, Foydalanuvchining shaxsiy ma’lumotlarini o‘z funksiyalarini bajarish uchun zarur bo‘lgan hajmda quyidagilar olishi mumkin: hosting va bulutli xizmatlar provayderlari; to‘lov tashkilotlari va ekvayring banklari; elektron pochta va push-xabarnoma servislarini ko‘rsatuvchilar; monitoring, tahlil va firibgarlikning oldini olish servislarini ko‘rsatuvchilar; maxfiylik majburiyati bilan bog‘langan Operatorning tashqi maslahatchilari (yuridik, auditorlik); O‘zbekiston Respublikasi qonunchiligida nazarda tutilgan hollarda va hajmda davlat organlari.
+
+4.6. Shaxsiy ma’lumotlarni ko‘rsatilgan oluvchilarga uzatish oluvchining ma’lumotlar maxfiyligi va xavfsizligini ta’minlash, shuningdek ulardan faqat e’lon qilingan maqsadlarda foydalanish majburiyatlarini nazarda tutuvchi shartnomalar asosida amalga oshiriladi.
+
+4.7. Operator Foydalanuvchilarning shaxsiy ma’lumotlarini uchinchi shaxslarga sotmaydi va ularni uchinchi shaxslarning to‘g‘ridan-to‘g‘ri marketing maqsadlari uchun uzatmaydi.
+
+5. SHAXSIY MA’LUMOTLARNI TRANSCHEGARAVIY UZATISH VA MAHALLIYLASHTIRISH
+
+5.1. Xorijiy AI-provayderlar, bulutli va texnik pudratchilar jalb etilishi sababli Foydalanuvchining shaxsiy ma’lumotlari O‘zbekiston Respublikasi hududidan tashqariga uzatilishi va u yerda qayta ishlanishi mumkin.
+
+5.2. Operator O‘zbekiston Respublikasi fuqarolarining shaxsiy ma’lumotlar bazalarini mahalliylashtirish bo‘yicha O‘zbekiston Respublikasi qonunchiligi talablariga rioya etilishini, shu jumladan tegishli shaxsiy ma’lumotlarni O‘zbekiston Respublikasi hududida joylashtirilgan ma’lumotlar bazalarining texnik vositalaridan foydalangan holda «Shaxsga doir ma’lumotlar to‘g‘risida»gi Qonun va qonunosti hujjatlarida belgilangan hajm va tartibda yig‘ish hamda dastlabki qayta ishlashni (saqlashni) ta’minlaydi va hosila yoki qo‘shimcha ma’lumotlarning transchegaraviy uzatilishini mazkur bo‘limga muvofiq amalga oshiradi.
+
+5.3. Transchegaraviy uzatishni amalga oshirishdan oldin Operator quyidagilarni baholaydi:
+
+  • shaxsiy ma’lumotlarni uzatish uchun qonuniy asos mavjudligini;
+
+  • oluvchi mamlakat qonunchiligi bilan ta’minlanadigan shaxsiy ma’lumotlarni himoya qilish darajasini yoki O‘zbekiston Respublikasi qonunchiligi talablariga mos keladigan shartnomaviy kafolatlar mavjudligini, shu jumladan maxfiylik, qayta ishlash maqsadlarini cheklash, saqlash muddatlari va ma’lumotlardan modellarni o‘qitish uchun ruxsatsiz foydalanishni taqiqlash shartlarini o‘z ichiga olgan ma’lumotlarni himoya qilish to‘g‘risidagi bitimlarni tuzish orqali;
+
+  • oluvchida texnik va tashkiliy himoya choralari mavjudligini.
+
+5.4. O‘zbekiston Respublikasi qonunchiligi shaxsiy ma’lumotlar subyektining transchegaraviy uzatishga alohida roziligini olishni talab qiladigan hollarda, bunday uzatish Operator tomonidan faqat tegishli rozilik olinganidan keyin amalga oshiriladi.
+
+6. SHAXSIY MA’LUMOTLARNI SAQLASH MUDDATLARI
+
+6.1. Shaxsiy ma’lumotlar ularni qayta ishlash maqsadlari talab qilganidan ortiq muddat saqlanmaydi, O‘zbekiston Respublikasi qonunchiligida uzoqroq saqlash muddati nazarda tutilgan yoki Operatorning huquqlari va qonuniy manfaatlarini himoya qilish uchun zarur bo‘lgan hollar bundan mustasno.
+
+Hisob qaydnomasi ma’lumotlari u o‘chirilgunga qadar, shuningdek qonunchilikda belgilangan majburiy muddat davomida saqlanadi. Bunda ma’lumotlarning bir qismi zaxira nusxalarini aylantirishning ichki jadvaliga muvofiq arxivlanadi.
+
+So‘rovlar va Javoblar tarixi Foydalanuvchi tanlagan sozlamalarga qarab saqlanadi. Bunday sozlamalar mavjud bo‘lmasa, tarix Hisob qaydnomasi o‘chirilgunga qadar saqlanadi. Yuqori maxfiylik rejimida muloqotlar umuman saqlanmasligi yoki shaxssizlantirilgan ko‘rinishda yetti kundan ko‘p bo‘lmagan muddat saqlanishi mumkin.
+
+Yuklangan fayllar tegishli So‘rovni qayta ishlash tugagunga yoki Foydalanuvchining o‘zi ularni o‘chirguniga qadar saqlanadi. Bunday fayllarning zaxira nusxalari to‘qson kungacha davom etishi mumkin bo‘lgan standart aylantirish sikli bo‘yicha o‘chiriladi.
+
+Xavfsizlik jurnallari o‘n ikki oy davomida saqlanadi. Hodisa tekshirilayotgan taqdirda ularni saqlash muddati tekshiruv o‘tkaziladigan davrga uzaytirilishi mumkin.
+
+To‘lov hujjatlari va operatsiyalar ma’lumotlari soliq va buxgalteriya qonunchiligida belgilangan muddatlarda saqlanadi. Bunda to‘lov kartalarining to‘liq rekvizitlari, odatda, Operatorda emas, balki to‘lov agregatori yoki ekvayrda saqlanadi.
+
+Shaxsiy ma’lumotlar subyektining roziliklari Kelishuv amal qiladigan butun davr davomida, shuningdek u bekor qilinganidan keyin da’vo muddati davomida saqlanadi. Bu ma’lumotlarni qayta ishlashning qonuniyligini tasdiqlash uchun zarur.
+
+Foydalanuvchining texnik yordam xizmatiga murojaatlari uch yilgacha saqlanadi. Nizo mavjud bo‘lsa, saqlash muddati nizo uzil-kesil hal etilgunga qadar uzaytirilishi mumkin.
+
+6.2. Saqlash muddatlari tugagach, shaxsiy ma’lumotlar o‘chirilishi yoki shaxssizlantirilishi lozim, qonunchilik Operatorga ularni saqlashni davom ettirish majburiyatini yuklaydigan hollar bundan mustasno.
+
+7. SHAXSIY MA’LUMOTLAR XAVFSIZLIGINI TA’MINLASH
+
+7.1. Operator shaxsiy ma’lumotlarni noqonuniy yoki tasodifiy kirish, yo‘q qilish, o‘zgartirish, bloklash, nusxa ko‘chirish, tarqatish, shuningdek boshqa noqonuniy harakatlardan himoya qilish bo‘yicha huquqiy, tashkiliy va texnik choralar majmuini qo‘llaydi, jumladan: zaruriy yetarlilik prinsipi asosida shaxsiy ma’lumotlarga kirish huquqlarini chegaralash; ma’lumotlarni uzatishda va qo‘llanilishi mumkin bo‘lgan hollarda saqlashda shifrlash; kriptografik kalitlarni boshqarish; muntazam zaxira nusxalarini yaratish; ma’lumotlar bilan amalga oshirilgan harakatlarni jurnalga qayd etish va xavfsizlik hodisalarini monitoring qilish; dasturiy ta’minotni o‘z vaqtida yangilash va zaifliklarni bartaraf etish; davriy penetratsion sinovlar va himoyalanganlikni baholash; xodimlarni shaxsiy ma’lumotlar to‘g‘risidagi qonunchilik talablari va ichki xavfsizlik siyosatlari bo‘yicha o‘qitish.
+
+7.2. Operator shaxsiy ma’lumotlar xavfsizligini ta’minlash uchun oqilona va yetarli choralarni ko‘radi, biroq obyektiv texnologik cheklovlarni hisobga olgan holda axborot tizimlarining barcha mumkin bo‘lgan tahdidlardan mutlaq himoyalanganligini kafolatlay olmaydi.
+
+7.3. Shaxsiy ma’lumotlarning maxfiyligi, yaxlitligi yoki mavjudligi buzilishiga olib kelgan hodisa yuz berganda, Operator xavfsizlik hodisalariga munosabat bildirish bo‘yicha ichki rejaga muvofiq harakat qiladi, hodisa oqibatlarini bartaraf etish choralarini ko‘radi hamda qonunchilikda nazarda tutilgan bo‘lsa, vakolatli davlat organini va/yoki ta’sir ko‘rgan shaxsiy ma’lumotlar subyektlarini belgilangan muddat va tartibda xabardor qiladi.
+
+8. SHAXSIY MA’LUMOTLAR SUBYEKTINING HUQUQLARI
+
+8.1. Foydalanuvchi shaxsiy ma’lumotlar subyekti sifatida quyidagi huquqlarga ega:
+
+  • Operator tomonidan uning shaxsiy ma’lumotlari qayta ishlanishiga oid axborotni, jumladan qayta ishlash maqsadlari, usullari va muddatlari, shuningdek ma’lumotlarni oluvchilar haqidagi ma’lumotlarni olish;
+
+  • to‘liq bo‘lmagan yoki noto‘g‘ri shaxsiy ma’lumotlarni aniqlashtirish va tuzatishni talab qilish;
+
+  • qonuniy asoslar mavjud bo‘lganda, xususan ular noqonuniy qayta ishlanganda yoki qayta ishlash maqsadlariga erishish imkonsiz bo‘lganda shaxsiy ma’lumotlarni bloklash yoki yo‘q qilishni talab qilish;
+
+  • tegishli murojaat yuborish orqali avval berilgan shaxsiy ma’lumotlarni qayta ishlashga rozilikni istalgan vaqtda qaytarib olish;
+
+  • marketing va axborot xabarlarini olishdan voz kechish, shuningdek brauzer yoki Servis interfeysi orqali cookie-fayllar sozlamalarini boshqarish;
+
+  • texnik va huquqiy jihatdan yo‘l qo‘yiladigan doirada o‘z Hisob qaydnomasini va unga bog‘liq Servisdan foydalanish tarixini o‘chirishni talab qilish;
+
+  • shaxsiy ma’lumotlarni qayta ishlash bilan bog‘liq Operator harakatlari yoki harakatsizligi ustidan vakolatli davlat organiga va/yoki sud tartibida shikoyat qilish.
+
+8.2. Operator shaxsiy ma’lumotlarning uchinchi shaxslarga noqonuniy oshkor etilishining oldini olish maqsadida ariza beruvchining shaxsini tasdiqlash uchun zarur bo‘lgan qo‘shimcha ma’lumotlarni so‘rashga haqli.
+
+8.3. Ma’lumotlarni o‘chirish huquqini amalga oshirish Operatorning qonunchilikda, shu jumladan soliq va buxgalteriya qonunchiligida belgilangan majburiyatlarini bajarishi; Operator yoki uchinchi shaxslarning huquqlari va qonuniy manfaatlarini himoya qilishi; firibgarlik yoki boshqa qoidabuzarlik holatlari bo‘yicha tekshiruv o‘tkazishi uchun zarur bo‘lgan hajmda, shuningdek zaxira nusxalarini standart aylantirish sikli bilan belgilanadigan hajmda cheklanishi mumkin. Mazkur sikl tugagunga qadar barcha zaxira nusxalaridan ma’lumotlarni to‘liq jismoniy o‘chirishni darhol texnik jihatdan amalga oshirish mumkin bo‘lmasligi mumkin.
+
+8.4. Foydalanuvchi kelishuvi va Maxfiylik siyosatiga muvofiq, Servis 16 yoshga to‘lmagan shaxslarning mustaqil foydalanishi uchun mo‘ljallanmagan. Bunday shaxslarning Servisdan foydalanishiga faqat ota-ona yoki boshqa qonuniy vakil nazorati va roziligi bilan yo‘l qo‘yiladi.
+
+8.5. Ta’lim yoki boshqa jarayon doirasida 16 yoshga to‘lmagan shaxslarga Servisdan foydalanish imkonini beradigan ta’lim muassasasi yoki boshqa tashkilot bunday shaxslarning shaxsiy ma’lumotlarini qayta ishlash uchun qonuniy asos mavjudligini va qonunchilikka muvofiq ularning ota-onalari (qonuniy vakillari)ning zarur roziliklari olinganligini mustaqil ravishda ta’minlashi shart.
+
+8.6. Operator 16 yoshga to‘lmagan shaxsning shaxsiy ma’lumotlari qonuniy vakilning tegishli roziligisiz va talablarni buzgan holda taqdim etilganligi haqida ishonchli ma’lumot olganda, bunday ma’lumotlarni o‘chirish bo‘yicha oqilona choralarni ko‘radi.
+
+9. MA’LUMOTLARNI AVTOMATLASHTIRILGAN TARZDA QAYTA ISHLASH
+
+9.1. Servis So‘rovning mohiyatiga ko‘ra Javob mazmunini shakllantirishga qaratilgan avtomatlashtirilgan qidiruv, reytinglash, moslashtirish va matn yaratish algoritmlaridan foydalanadi va bu Foydalanuvchining shaxsi, huquqlari yoki majburiyatlariga nisbatan inson ishtirokisiz yuridik ahamiyatga ega qarorlarni avtomatlashtirilgan tarzda qabul qilish hisoblanmaydi.
+
+9.2. Operator qonunchilikda bevosita nazarda tutilgan yoki Foydalanuvchining alohida roziligi olingan hollar bundan mustasno, Foydalanuvchining shaxsiy ma’lumotlarini avtomatlashtirilgan qayta ishlashdan, shu jumladan profillashtirishdan, Foydalanuvchi uchun yuridik oqibatlarni keltirib chiqaradigan yoki uning huquq va qonuniy manfaatlariga boshqacha tarzda sezilarli ta’sir ko‘rsatadigan qarorlarni inson tomonidan qayta ko‘rib chiqish imkoniyatisiz qabul qilish uchun foydalanmaydi.
+
+9.3. Texnik va xulq-atvorga oid ma’lumotlarni cheklangan avtomatlashtirilgan tarzda qayta ishlash Operator tomonidan Servis xavfsizligini ta’minlash uchun zarur bo‘lgan hajmda qo‘llanilishi mumkin.
+
+10. COOKIE-FAYLLAR VA O‘XSHASH TEXNOLOGIYALAR
+
+10.1. Servisning ishlashini ta’minlash, foydalanuvchi sozlamalarini saqlash, foydalanish tahlilini amalga oshirish va rozilik mavjud bo‘lganda marketing maqsadlarida Servis cookie-fayllar, brauzerning lokal xotirasi va o‘xshash texnologiyalardan foydalanadi.
+
+10.2. Foydalaniladigan cookie toifalarining batafsil ro‘yxati, ularning vazifasi, amal qilish muddati va cookie sozlamalarini boshqarish tartibi mazkur Siyosat bilan bir qatorda Kelishuvning tarkibiy qismi hisoblangan alohida Cookie Policy hujjatida belgilanadi.
+
+10.3. Foydalanuvchi ayrim cookie toifalarini o‘chirib qo‘yish Servis funksiyalarini cheklashi mumkinligini hisobga olgan holda, o‘z brauzeri sozlamalari yoki Servis saytida joylashtirilgan maxsus rozilikni boshqarish banneri (cookie-banner) orqali cookie-fayllardan foydalanishni boshqarishga haqli.
+
+11. YAKUNIY QOIDALAR
+
+11.1. Taraflar O‘zbekiston Respublikasining shaxsiy ma’lumotlar to‘g‘risidagi qonunchiligi va mazkur huquqiy munosabatlarni tartibga soluvchi boshqa hujjatlarga muvofiq javobgar bo‘ladi.
+
+11.1. Operator mazkur Siyosatga bir tomonlama tartibda o‘zgartirishlar kiritishga haqli. Amaldagi tahrir Kelishuvga o‘zgartirish kiritish tartibiga o‘xshash tartibda, kuchga kirish sanasi ko‘rsatilgan holda Servis saytida e’lon qilinadi.
+
+11.2. Shaxsiy ma’lumotlarni qayta ishlash maqsadlari yoki boshqa muhim shartlarning o‘zgarishi qonunchilikka muvofiq Foydalanuvchining roziligini olishni talab qilsa, bunday rozilik Operator tomonidan yangi shartlarda qayta ishlash boshlanishidan oldin so‘raladi.
+
+11.3. O‘zgartirishlar kuchga kirganidan keyin Servisdan foydalanishni davom ettirish, qonunchilikka muvofiq alohida rozilik olish talab etilmaydigan qismida Foydalanuvchining Siyosatning yangi tahririga roziligini anglatadi.
+
+11.4. Operatorning javobi yoki shaxsiy ma’lumotlarni qayta ishlash tartibiga rozi bo‘lmagan taqdirda, Foydalanuvchi shaxsiy ma’lumotlar sohasidagi vakolatli davlat organiga, shuningdek O‘zbekiston Respublikasi qonunchiligida belgilangan tartibda sudga murojaat qilishga haqli.
+
+12. OPERATOR REKVIZITLARI
+
+OPERATOR
+
+«IN SCIENCE» MChJ
+
+Manzil: O‘zbekiston Respublikasi, Toshkent shahri, Mirzo Ulug‘bek tumani, Navnihol mahallasi, Navnihol MFY, Tepamasjid ko‘chasi, 4-uy
+
+STIR: 307595007
+
+IFUT (OKED): 58140
+
+Hisob raqami: 20208000305258050001
+
+«O‘zsanoatqurilishbank» ATB Toshkent mintaqaviy filiali, Toshkent, O‘zbekiston
+
+MFO: 00440
+
+Elektron pochta: info@inscience.uz
+
+Tel.: +998 99 006 61 10

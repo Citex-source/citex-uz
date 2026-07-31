@@ -1,0 +1,313 @@
+This Privacy Policy forms an integral part of the CiteX User Agreement and shall be read and interpreted together with that document.
+
+1. GENERAL PROVISIONS
+
+1.1. This Privacy Policy (the “Policy”) sets out the procedure and terms for the processing of personal data of natural persons in connection with their use of the CITEX.UZ website, mobile applications, APIs, and other CiteX services (the “Service”) by IN SCIENCE Limited Liability Company (the “Operator”).
+
+1.2. This Policy forms an integral part of the CiteX User Agreement (the “Agreement”) and has been developed for the purpose of implementing the Operator’s obligations under the User Agreement.
+
+1.3. This Policy has been prepared taking into account that CiteX is an information and analytical system that uses search, data retrieval, machine learning, and generative artificial intelligence to generate Responses on the basis of sources available to the Service.
+
+The nature of the Service determines the specific features of processing personal data contained in User Requests.
+
+1.4. The Operator processes personal data in accordance with the following principles:
+
+  • respect for the constitutional rights and freedoms of individuals and citizens;
+
+  • lawfulness of the purposes and methods of personal data processing;
+
+  • accuracy and reliability of personal data;
+
+  • confidentiality and security of personal data;
+
+  • equality of the rights of data subjects, database owners, and database operators;
+
+  • restriction of processing to the achievement of specific, predetermined, and lawful purposes;
+
+  • prohibition against combining personal data databases created for mutually incompatible purposes;
+
+  • proportionality of the scope and nature of the data processed to the stated purposes of processing (data minimisation).
+
+1.5. By using the Service, providing personal data, and/or separately indicating consent, the User confirms that the User has read this Policy and consents to the processing of personal data on the terms set out herein.
+
+If the User does not agree with this Policy, the User must discontinue use of the Service and refrain from providing personal data.
+
+1.6. The following terms are used in this Privacy Policy:
+
+  • Personal Data means information recorded on an electronic, paper, and/or other tangible medium that relates to a specific natural person or makes it possible to identify that person;
+
+  • Personal Data Subject (Data Subject) means the natural person to whom the Personal Data relates;
+
+  • Personal Data Database means a database in the form of an information system containing Personal Data;
+
+  • Processing of Personal Data means the performance of one or more operations involving the collection, systematisation, storage, alteration, supplementation, use, provision, dissemination, transfer, depersonalisation, and destruction of Personal Data;
+
+  • Personal Data Database Operator (Operator) means a government authority, natural person, and/or legal entity that processes Personal Data;
+
+  • Personal Data Database Owner (Owner) means a government authority, natural person, and/or legal entity entitled to possess, use, and dispose of a Personal Data Database;
+
+  • Third Party means any person other than the Data Subject, Owner, and/or Operator who is connected with them through circumstances or relationships involving the Processing of Personal Data.
+
+2. SOURCES AND REGISTRATION OF THE PERSONAL DATA DATABASE
+
+2.1. The User’s Personal Data may be received by the Operator from various sources and in various forms, including:
+
+  • directly from the User, when the User completes registration forms, creates an Account, uses the functionality of the Service, or voluntarily provides information;
+
+  • automatically, through the technical means of the User’s device and software during use of the Service, including cookie data, IP address, browser settings, and information concerning the technical characteristics of the device;
+
+  • from a corporate customer or employer, where the User obtains access to the Service through a corporate Account created and administered by the employer or another legal entity;
+
+  • from payment and technical contractors engaged by the Operator to support operation of the Service, process settlements and transactions, or provide related services;
+
+  • from publicly available sources, to the extent such sources form part of the data corpus used by the Service to generate Responses and provide information to the User.
+
+Where Personal Data is received from Third Parties, including a corporate customer that has created an Account for its employee, the Operator assumes that the Third Party has a lawful basis for transferring the data and has obtained all consents required from the Data Subject under applicable law.
+
+2.2. Personal Data Databases created by the Operator in connection with operation of the Service shall be recorded or registered, prior to their actual operation, in the relevant state register of Personal Data Databases in accordance with the procedure established by the legislation of the Republic of Uzbekistan, except where no such registration requirement applies to the relevant category of database.
+
+2.3. The Operator may process the following Personal Data of the User:
+
+  • name, pseudonym, or account name;
+
+  • email address and/or telephone number;
+
+  • information concerning the User’s organisation and position, where a corporate Tariff is used;
+
+  • interface language and Account settings;
+
+  • unique Account identifier;
+
+  • password hash; the Operator does not store passwords in plaintext;
+
+  • session and refresh tokens and device identifiers;
+
+  • information concerning the dates, times, and methods of logging into the Account and the history of access recovery;
+
+  • the content of Requests, the history of interactions with the Service, and generated Responses;
+
+  • feedback, ratings of Response quality, and complaints concerning Response content;
+
+  • uploaded documents, images, bibliographic records, and any Personal Data contained in such materials at the User’s initiative;
+
+  • information concerning the status, amount, tariff plan, date, and identifier of a payment transaction; the Operator does not store full payment card details, which are processed independently by the payment aggregator;
+
+  • IP address, information concerning the device, browser, and operating system, cookies and similar technologies, and logs of errors and information security events;
+
+  • data contained in communications with customer support.
+
+2.4. The Service is not intended for the targeted collection of special categories of Personal Data, including information concerning racial or ethnic origin, political opinions, religious or other beliefs, health, intimate life, or biometric and genetic data.
+
+The User must not intentionally submit such information through Requests or uploaded documents unless there is a lawful basis and a genuine need to do so for the purposes of using the Service.
+
+2.5. If such information is nevertheless provided to the Operator as part of User Content, the Operator shall process it only to the extent and for the period necessary to provide the functionality of the Service in relation to the specific Request, applying enhanced safeguards.
+
+The User is responsible for the lawfulness of the transfer of such information in accordance with the legislation of the Republic of Uzbekistan, this Privacy Policy, and the User Agreement.
+
+3. PURPOSES AND LEGAL BASES FOR PROCESSING PERSONAL DATA
+
+3.1. Personal Data is processed on the following legal bases:
+
+  • the consent of the Data Subject;
+
+  • the necessity of performing the Agreement to which the User is a party;
+
+  • the necessity of complying with an obligation imposed by the legislation of the Republic of Uzbekistan;
+
+  • the necessity of exercising the rights and legitimate interests of the Operator or Third Parties, provided that the rights and freedoms of the Data Subject are not thereby infringed.
+
+3.2. Personal Data is processed for the following purposes:
+
+  • registering the User and creating an Account, and identifying and authenticating the User when logging into the Service;
+
+  • entering into and performing the Agreement and providing access to the functionality of the Service in accordance with the selected Tariff;
+
+  • processing Requests and generating Responses, including through the use of external AI Providers;
+
+  • retaining the User’s interaction history and settings to ensure continuity in the use of the Service;
+
+  • processing settlements, issuing invoices, and maintaining accounting and tax records;
+
+  • ensuring information security of the Service, preventing fraud and abuse, and responding to incidents;
+
+  • providing technical support and handling User enquiries;
+
+  • improving the performance of search and ranking algorithms, the matching of quotations to Sources, corpus coverage, the accuracy of quantitative data extraction, and the linguistic quality of Responses;
+
+  • complying with obligations imposed by the legislation of the Republic of Uzbekistan, including responding to lawful requests from authorised government authorities;
+
+  • carrying out depersonalised statistical and analytical processing of data;
+
+  • sending informational and marketing communications solely where the User has separately consented, which consent may be withdrawn at any time.
+
+3.3. Withdrawal of the User’s consent does not affect the lawfulness of processing carried out before withdrawal and does not terminate Processing of Personal Data that continues on another lawful basis, including for the purpose of complying with document-retention obligations under tax and accounting legislation.
+
+4. DATA PROCESSING IN CONNECTION WITH THE GENERATION OF RESPONSES
+
+4.1. For the purpose of generating a Response, the Operator may engage external providers of language models and generative artificial intelligence, cloud computing infrastructure providers, vector representation services, search-result ranking and reranking services, and quality and security monitoring systems (collectively, “AI Providers”).
+
+4.2. AI Providers receive only the minimum amount of data necessary to generate a Response, namely the content of the Request, relevant excerpts from Sources, technical instructions or system prompts, and the operation identifier.
+
+A direct identifier of the User, contact details, and other Account information are transferred to an AI Provider only where technically necessary to provide the relevant functionality.
+
+4.3. When selecting AI Providers and configuring integrations with them, the Operator gives priority to API access modes under which transmitted Request data is not used by the provider to train its publicly available models and, where technically and commercially feasible, includes corresponding assurances in its agreement with the AI Provider.
+
+4.4. Interaction with AI Providers does not replace or modify the provisions of the User Agreement concerning the nature and limitations of generated Responses. The result of processing a Request by an AI Provider is automated and must be used by the User subject to the limitations set out in the User Agreement.
+
+4.5. In addition to AI Providers, the following persons may receive the User’s Personal Data to the extent necessary for the performance of their functions:
+
+  • hosting and cloud service providers;
+
+  • payment organisations and acquiring banks;
+
+  • email and push-notification service providers;
+
+  • monitoring, analytics, and fraud-prevention service providers;
+
+  • the Operator’s external legal and audit advisers, who are bound by confidentiality obligations;
+
+  • government authorities, in the cases and to the extent provided for by the legislation of the Republic of Uzbekistan.
+
+4.6. Personal Data is transferred to the recipients specified above on the basis of agreements requiring the recipient to maintain the confidentiality and security of the data and to use it exclusively for the stated purposes.
+
+4.7. The Operator does not sell Users’ Personal Data to Third Parties or transfer it for the direct marketing purposes of Third Parties.
+
+5. CROSS-BORDER TRANSFER AND LOCALISATION OF PERSONAL DATA
+
+5.1. Due to the engagement of foreign AI Providers and cloud and technical contractors, the User’s Personal Data may be transferred to and processed outside the territory of the Republic of Uzbekistan.
+
+5.2. The Operator shall comply with the requirements of the legislation of the Republic of Uzbekistan concerning the localisation of Personal Data Databases relating to citizens of the Republic of Uzbekistan, including the obligation to ensure that the collection and initial processing and storage of the relevant Personal Data are carried out using technical means and databases located within the territory of the Republic of Uzbekistan, to the extent and in the manner prescribed by the Law “On Personal Data” and subordinate legislation. Cross-border transfers of derivative or supplementary information shall be carried out in accordance with this Section.
+
+5.3. Before carrying out a cross-border transfer, the Operator assesses:
+
+  • whether there is a lawful basis for the transfer of Personal Data;
+
+  • the level of protection of Personal Data afforded by the laws of the recipient country or the availability of contractual safeguards meeting the requirements of the legislation of the Republic of Uzbekistan, including by entering into data protection agreements containing provisions on confidentiality, purpose limitation, retention periods, and the prohibition of unauthorised use of data for model training;
+
+  • the availability of technical and organisational safeguards implemented by the recipient.
+
+5.4. Where the legislation of the Republic of Uzbekistan requires the separate consent of the Data Subject for a cross-border transfer, the Operator shall carry out such transfer only after obtaining the relevant consent.
+
+6. PERSONAL DATA RETENTION PERIODS
+
+6.1. Personal Data shall not be retained for longer than is necessary for the purposes for which it is processed, except where a longer retention period is required by the legislation of the Republic of Uzbekistan or is necessary to protect the rights and legitimate interests of the Operator.
+
+Account data is retained until the Account is deleted and thereafter for any mandatory period prescribed by law. Certain information may be archived in accordance with the Operator’s internal backup rotation schedule.
+
+The history of Requests and Responses is retained in accordance with the settings selected by the User. If no such settings are available, the history is retained until the Account is deleted. In enhanced-privacy mode, interactions may not be retained at all or may be retained in depersonalised form for no more than seven days.
+
+Uploaded files are retained until processing of the relevant Request has been completed or until the User deletes them. Backup copies of such files are deleted in accordance with the standard rotation cycle, which may take up to ninety days.
+
+Security logs are retained for twelve months. If an incident is investigated, their retention period may be extended for the duration of the investigation.
+
+Payment documents and transaction data are retained for the periods prescribed by tax and accounting legislation. Full payment card details are generally retained by the payment aggregator or acquirer rather than by the Operator.
+
+The Data Subject’s consents are retained throughout the term of the Agreement and for the applicable limitation period after its termination. This is necessary to demonstrate the lawfulness of the processing.
+
+User communications with customer support are retained for up to three years. If a dispute arises, the retention period may be extended until the dispute is finally resolved.
+
+6.2. Upon expiry of the applicable retention periods, Personal Data shall be deleted or depersonalised, except where the law requires the Operator to continue retaining it.
+
+7. PERSONAL DATA SECURITY
+
+7.1. The Operator implements a combination of legal, organisational, and technical measures to protect Personal Data against unlawful or accidental access, destruction, alteration, blocking, copying, dissemination, and other unlawful actions, including:
+
+  • differentiating access rights to Personal Data in accordance with the need-to-know and least-privilege principles;
+
+  • encryption of data in transit and, where applicable, at rest;
+
+  • management of cryptographic keys;
+
+  • regular backups;
+
+  • logging of operations involving data and monitoring of security events;
+
+  • timely software updates and remediation of vulnerabilities;
+
+  • periodic penetration testing and security assessments;
+
+  • training employees regarding personal data legislation and internal security policies.
+
+7.2. The Operator takes reasonable and sufficient measures to ensure the security of Personal Data; however, in light of objective technological limitations, it cannot guarantee that information systems will be absolutely secure against every possible threat.
+
+7.3. If an incident results in a breach of the confidentiality, integrity, or availability of Personal Data, the Operator shall act in accordance with its internal security incident response plan, take measures to mitigate the consequences of the incident, and, where required by law, notify the authorised government authority and/or the affected Data Subjects within the prescribed time limits and in the prescribed manner.
+
+8. RIGHTS OF THE PERSONAL DATA SUBJECT
+
+8.1. As a Data Subject, the User has the right to:
+
+  • obtain from the Operator information concerning the processing of the User’s Personal Data, including the purposes, methods, and periods of processing and information concerning data recipients;
+
+  • require the clarification or correction of incomplete or inaccurate Personal Data;
+
+  • require the blocking or destruction of Personal Data where lawful grounds exist, including where such data is processed unlawfully or the purposes of processing can no longer be achieved;
+
+  • withdraw previously granted consent to the Processing of Personal Data at any time by submitting an appropriate request;
+
+  • opt out of marketing and informational communications and manage cookie settings through the browser or Service interface;
+
+  • request deletion of the Account and the associated history of use of the Service to the extent technically and legally permissible;
+
+  • challenge the Operator’s acts or omissions relating to the Processing of Personal Data before the authorised government authority and/or a court.
+
+8.2. The Operator may request additional information necessary to verify the identity of the applicant in order to prevent unlawful disclosure of Personal Data to Third Parties.
+
+8.3. The exercise of the right to erasure may be limited to the extent necessary for the Operator to comply with statutory obligations, including tax and accounting requirements; protect the rights and legitimate interests of the Operator or Third Parties; investigate fraud or another violation; and accommodate the standard backup rotation cycle, before the expiry of which immediate physical deletion of data from every backup copy may not be technically possible.
+
+8.4. In accordance with the User Agreement and this Privacy Policy, the Service is not intended for independent use by persons under the age of sixteen.
+
+Such persons may use the Service only under the supervision and with the consent of a parent or other legal representative.
+
+8.5. An educational or other organisation that provides persons under the age of sixteen with access to the Service as part of an educational or other process must independently ensure that there is a lawful basis for processing their Personal Data and that all consents required by law have been obtained from their parents or legal representatives.
+
+8.6. If the Operator receives reliable information that Personal Data of a person under the age of sixteen has been provided in breach of this Policy without the proper consent of a legal representative, the Operator shall take reasonable measures to delete such data.
+
+9. AUTOMATED DATA PROCESSING
+
+9.1. The Service uses automated search, ranking, matching, and text-generation algorithms to generate Responses addressing the substance of the Request. Such processing does not constitute automated decision-making that produces legal effects concerning the identity, rights, or obligations of the User without human involvement.
+
+9.2. The Operator does not use automated Processing of the User’s Personal Data, including profiling, to make decisions that produce legal effects for the User or otherwise significantly affect the User’s rights and legitimate interests without the possibility of human review, except where expressly permitted by law or by the User’s separate consent.
+
+9.3. Limited automated processing of technical and behavioural data may be carried out by the Operator to the extent necessary to ensure the security of the Service.
+
+10. COOKIES AND SIMILAR TECHNOLOGIES
+
+10.1. The Service uses cookies, browser local storage, and similar technologies to ensure the operation of the Service, retain User settings, analyse usage, and, where consent has been obtained, carry out marketing activities.
+
+10.2. A detailed list of the categories of cookies used, their purposes and duration, and the procedure for managing cookie settings is set out in a separate Cookie Policy, which forms part of the Agreement together with this Policy.
+
+10.3. The User may manage the use of cookies through browser settings or a dedicated consent-management banner on the Service website, subject to the understanding that disabling certain categories of cookies may limit the functionality of the Service.
+
+11. FINAL PROVISIONS
+
+11.1. The Parties shall be liable in accordance with the legislation of the Republic of Uzbekistan concerning Personal Data and other laws and regulations governing the relevant legal relationship.
+
+11.1. The Operator may amend this Policy unilaterally. The current version shall be published on the Service website together with its effective date, in accordance with a procedure equivalent to that applicable to amendments to the Agreement.
+
+11.2. Where a change to the purposes of Processing Personal Data or to other material terms requires the User’s consent under applicable law, the Operator shall request such consent before commencing processing on the new terms.
+
+11.3. Continued use of the Service after amendments take effect constitutes the User’s acceptance of the revised Policy to the extent that applicable law does not require separate consent.
+
+11.4. If the User disagrees with the Operator’s response or with the manner in which the User’s Personal Data is processed, the User may apply to the authorised government authority responsible for personal data protection and may also seek judicial relief in accordance with the legislation of the Republic of Uzbekistan.
+
+12. OPERATOR DETAILS
+
+OPERATOR
+
+IN SCIENCE LLC
+
+Address: 4 Tepamasjid Street, Navnihol MFY, Navnihol Mahalla, Mirzo Ulugbek District, Tashkent, Republic of Uzbekistan
+
+Taxpayer Identification Number (TIN): 307595007
+
+OKED: 58140
+
+Settlement Account: 20208000305258050001
+
+JSCB O‘zsanoatqurilishbank, Tashkent Regional Branch, Tashkent, Republic of Uzbekistan
+
+MFO: 00440
+
+Email: info@inscience.uz
+
+Telephone: +998 99 006 61 10

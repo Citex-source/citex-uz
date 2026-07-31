@@ -1,0 +1,333 @@
+FOYDALANUVCHI KELISHUVI
+
+1. UMUMIY QOIDALAR
+
+1.1. Mazkur Foydalanuvchi kelishuvi (keyingi o‘rinlarda — «Kelishuv») ommaviy oferta hisoblanadi va, bir tomondan IN SCIENCE» MChJ (keyingi o‘rinlarda — «Operator») hamda, ikkinchi tomondan, Saytda ro‘yxatdan o‘tish orqali Servisdan foydalanish huquqini olgan jismoniy yoki yuridik shaxs (keyingi o‘rinlarda — «Foydalanuvchi») o‘rtasidagi munosabatlarni tartibga soladi. Operator va Foydalanuvchi birgalikda «Taraflar», alohida holda esa «Taraf» deb ataladi va Foydalanuvchining «CiteX» saytidan foydalanishiga doir mazkur Kelishuvni tuzadilar.
+
+1.2. «Servis» deganda «CITEX.UZ» manzilida joylashgan veb-sayt, mobil va desktop ilovalar, dasturiy interfeyslar (API), shuningdek «CiteX» tovar belgisi/belgilanishi ostida taqdim etiladigan boshqa tegishli raqamli mahsulotlar va funksiyalar majmui tushuniladi.
+
+1.3. CiteX — So‘rov qayta ishlanayotgan vaqtda Servis uchun mavjud bo‘lgan Manbalar asosida Foydalanuvchi So‘rovlariga avtomatlashtirilgan Javoblarni shakllantirish uchun qidiruv va ma’lumotlarni ajratib olish texnologiyalari, mashinaviy o‘qitish usullari hamda generativ sun’iy intellektdan foydalanadigan axborot-tahliliy tizimdir.
+
+1.4. Foydalanuvchi quyidagi harakatlardan birini amalga oshirgan paytdan boshlab (qaysi biri avval sodir bo‘lsa) Kelishuv hech qanday e’tiroz va shartlarsiz to‘liq hajmda tuzilgan va Foydalanuvchi tomonidan qabul qilingan hisoblanadi:
+
+  (a) «Ro‘yxatdan o‘tish», «Davom etish», «Qabul qilaman», «To‘lash» yoki o‘xshash mazmundagi boshqa tugmani bosish;
+
+  (b) Kelishuv shartlariga rozilikni bildiruvchi alohida belgini qo‘yish;
+
+  (v) Foydalanuvchiga Kelishuv matni bilan bevosita havola orqali tanishish imkoniyati berilganidan keyin Servisning istalgan funksiyasidan amalda foydalanish.
+
+Ko‘rsatilgan harakatlar Foydalanuvchining Kelishuv ostiga o‘z qo‘li bilan qo‘ygan imzosi bilan teng yuridik kuchga ega.
+
+2. ATAMALAR VA TA’RIFLAR
+
+Agar kontekstdan boshqacha ma’no bevosita kelib chiqmasa, Kelishuvda qo‘llanilgan atamalar quyidagi ma’nolarga ega:
+
+  • Foydalanuvchi — ro‘yxatdan o‘tgan va Servisdan foydalanish huquqini olgan va/yoki uning funksiyalaridan, shu jumladan tanishuv rejimida, istalgan usulda foydalanadigan har qanday jismoniy yoki yuridik shaxs.
+
+  • Hisob qaydnomasi — elektron pochta manzili, telefon raqami yoki uchinchi tomonning yagona kirish xizmati orqali identifikatsiya qilinadigan Foydalanuvchining Servisdagi hisob qaydnomasi.
+
+  • So‘rov — Javob olish maqsadida Foydalanuvchi tomonidan Servisga yuborilgan har qanday matn, fayl, tasvir, ovozli xabar, metama’lumot yoki boshqa axborot.
+
+  • Javob — Servis tomonidan So‘rovni avtomatlashtirilgan tarzda qayta ishlash natijasi bo‘lib, generativ sun’iy intellekt va/yoki mashinaviy o‘qitish usullari yordamida shakllantirilgan matn, Manbalarga havolalar, iqtiboslar, ajratib olingan ma’lumotlar, yaratilgan xulosalar, jadvallar va boshqa materiallarni o‘z ichiga oladi.
+
+  • Manba — Servis foydalanish imkoniga ega bo‘lgan va Javobni shakllantirishda ishlatiladigan har qanday hujjat, nashr, normativ-huquqiy hujjat, sud hujjati, ma’lumotlar bazasi yoki boshqa material.
+
+  • Foydalanuvchi kontenti — Foydalanuvchi tomonidan Servisga So‘rov sifatida yoki boshqa usulda uzatilgan har qanday axborot, ma’lumotlar, fayllar va materiallar.
+
+  • AI-provayder — Servis faoliyatini ta’minlash uchun Operator jalb qiladigan sun’iy intellekt modellari, hisoblash infratuzilmasi, bulutli servislar yoki API yetkazib beruvchi uchinchi shaxs.
+
+  • Tarif — Operator saytida e’lon qilingan Servisdan pulli foydalanish tartibi va shartlari, shu jumladan narx, foydalanish hajmi va kirish huquqi beriladigan davr.
+
+  • AI gallyutsinatsiyasi — generativ model tomonidan faktik bayonot, havola yoki iqtibos sifatida taqdim etilgan, biroq ko‘rsatilgan Manbaning haqiqiy mazmuni bilan tasdiqlanmaydigan yoki real Manba bilan bog‘liq bo‘lmagan natija.
+
+3. SERVISDAN FOYDALANISH HUQUQI
+
+3.1. Ro‘yxatdan o‘tish
+
+3.1.1. Servisning to‘liq funksiyalaridan foydalanish uchun Foydalanuvchi Servis so‘ragan ishonchli, aniq va dolzarb ma’lumotlarni ko‘rsatgan holda Hisob qaydnomasini yaratishi lozim. Servisning tanishuv funksiyalaridan ro‘yxatdan o‘tmasdan foydalanish Operator o‘z ixtiyoriga ko‘ra belgilaydigan hajmda mumkin.
+
+3.1.2. Foydalanuvchi o‘z Hisob qaydnomasiga kirish rekvizitlari (login, parol, API tokenlari) saqlanishi uchun to‘liq javobgar bo‘lib, ruxsatsiz kirishning har qanday holati yoki Hisob qaydnomasi buzilgan bo‘lishi mumkinligi haqidagi gumon to‘g‘risida Operatorni darhol xabardor qilishi shart. Foydalanuvchi xabardor qilmagan yoki o‘z vaqtida xabardor qilmagan taqdirda, Hisob qaydnomasidan uchinchi shaxslar foydalanishi oqibatida yuzaga kelgan zararlar uchun Operator javobgar bo‘lmaydi.
+
+3.1.3. Agar korporativ/jamoaviy Tarif shartlarida boshqacha qoida bevosita nazarda tutilmagan bo‘lsa, bitta Hisob qaydnomasi bitta Foydalanuvchi tomonidan foydalanish uchun mo‘ljallangan. Kirish rekvizitlarini uchinchi shaxslarga berish, shuningdek Tarif limitlarini chetlab o‘tish maqsadida umumiy kirishdan foydalanish Kelishuvning jiddiy buzilishi deb hisoblanadi va Operator tomonidan shartnomaning bir tomonlama bekor qilinishiga olib keladi.
+
+3.2. Taqdim etiladigan huquqlar hajmi
+
+3.2.1. Foydalanuvchi mazkur Kelishuvga rioya qilgan taqdirda, Operator unga Servisga kirish va undan faqat mazkur Kelishuvda belgilangan maqsadlarda hamda tanlangan Tarifga mos hajmda foydalanish uchun cheklangan, qaytarib olinadigan, mutlaq bo‘lmagan, boshqa shaxsga o‘tkazilmaydigan va sublicenziya berish mumkin bo‘lmagan huquqni taqdim etadi.
+
+3.2.2. Mazkur Kelishuv Foydalanuvchiga Operatorning dasturiy ta’minoti, algoritmlari, ma’lumotlar bazalari, hujjatlari yoki boshqa intellektual mulk obyektlariga nisbatan hech qanday huquqni o‘tkazmaydi.
+
+3.3. Texnik va yoshga oid cheklovlar
+
+3.3.1. Operator o‘z ixtiyoriga ko‘ra texnik limitlarni (So‘rovlar hajmi, qayta ishlash tezligi, yuklanadigan fayllar hajmi) joriy etish va o‘zgartirish, texnik xizmat ko‘rsatish, axborot xavfsizligini ta’minlash, shuningdek O‘zbekiston Respublikasi qonunchiligida nazarda tutilgan hollarda kirishni vaqtincha to‘xtatib turishga haqli. Agar bunday xabarnoma texnik jihatdan imkonsiz yoki ko‘rilayotgan choralarning shoshilinchligi sababli maqsadga muvofiq bo‘lmasa, oldindan xabardor qilish talab etilmaydi.
+
+3.3.2. Servis 16 yoshga to‘lmagan shaxslarning mustaqil foydalanishi uchun mo‘ljallanmagan. Bunday shaxslarning Servisdan foydalanishiga faqat ota-ona yoki boshqa qonuniy vakilning nazorati va roziligi bilan yo‘l qo‘yiladi; mazkur vakil bunday foydalanish uchun to‘liq javobgar bo‘ladi.
+
+3.3.3. Operator Foydalanuvchilarning yoshini tekshirmaydi va ro‘yxatdan o‘tishda berilgan tasdiqlarga tayanadi. Yoshni bila turib noto‘g‘ri ko‘rsatish Kelishuvning buzilishi hisoblanadi.
+
+4. TARIFLAR
+
+4.1. To‘lov tartibi
+
+4.1.1. Pulli Tariflarning qiymati, ular bo‘yicha taqdim etiladigan huquqlar hajmi va hisob-kitob davri buyurtma rasmiylashtirilishi va/yoki to‘lov ma’lumotlari kiritilishidan oldin Foydalanuvchiga ma’lum qilinadi.
+
+4.1.2. To‘lov 100 foizlik oldindan to‘lov shaklida amalga oshiriladi. Operatorning pulli funksiyalardan foydalanish huquqini berish majburiyati pul mablag‘lari to‘liq kelib tushganidan keyin yuzaga keladi.
+
+4.1.3. To‘lovlarni qayta ishlash mustaqil to‘lov agregatorlari va banklar jalb qilingan holda amalga oshirilishi mumkin. Operator Foydalanuvchining to‘lov kartalari to‘liq rekvizitlarini saqlamaydi va qayta ishlamaydi hamda to‘lov agregatori tomonida yuz bergan uzilishlar, xatolar yoki ma’lumotlar sizib chiqishi uchun javobgar bo‘lmaydi.
+
+4.2. Avtomatik uzaytirish
+
+4.2.1. Avtomatik uzaytiriladigan obuna faqat Foydalanuvchining aniq ifodalangan roziligi (buyurtma rasmiylashtirilayotganda alohida belgi qo‘yish) olinganda faollashtiriladi. Agar Foydalanuvchi joriy davr tugashidan kamida 24 (yigirma to‘rt) soat oldin shaxsiy kabinetda ko‘rsatilgan usulda avtomatik uzaytirishni bekor qilmagan bo‘lsa, joriy hisob-kitob davri tugagach keyingi davr qiymati avtomatik ravishda yechib olinadi.
+
+4.2.2. Operator tanlangan Tarif qiymati yechib olinishi kutilayotgan sanadan kamida 3 (uch) kalendar kun oldin Foydalanuvchiga bo‘lajak yechib olish to‘g‘risida xabarnoma yuboradi.
+
+4.3. Pul mablag‘larini qaytarish
+
+4.3.1. Foydalanuvchi Foydalanuvchi kelishuvini muddatidan oldin bekor qilgan taqdirda, davrning foydalanilmagan qismi uchun pul qaytarilmaydi.
+
+4.4. Narxni o‘zgartirish
+
+4.4.1. Operator Tariflar narxi va tarkibini bir tomonlama tartibda o‘zgartirishga haqli. Narxning o‘zgarishi allaqachon to‘langan joriy hisob-kitob davriga ta’sir qilmaydi; yangi narx Foydalanuvchi kamida 10 (o‘n) kalendar kun oldin xabardor qilingan taqdirda keyingi davrdan boshlab qo‘llaniladi.
+
+5. FOYDALANUVCHINING HUQUQ VA MAJBURIYATLARI
+
+5.1. Foydalanuvchi quyidagi huquqlarga ega:
+
+  • Servis funksiyalaridan tanlangan Tarifda nazarda tutilgan hajmda, mazkur Kelishuv va O‘zbekiston Respublikasi qonunchiligiga zid bo‘lmagan shaxsiy yoki professional maqsadlarda foydalanish;
+
+  • tegishli Tarif uchun belgilangan tartib va hajmda texnik yordam olish;
+
+  • istalgan vaqtda Servisdan foydalanishni to‘xtatish va Maxfiylik siyosatida nazarda tutilgan tartibda o‘z Hisob qaydnomasini o‘chirishni talab qilish.
+
+5.2. Foydalanuvchi quyidagilarga majbur:
+
+  • ro‘yxatdan o‘tishda ishonchli, aniq va to‘liq axborot taqdim etish hamda uning dolzarbligini saqlab turish;
+
+  • Servisdan faqat uning maqsadiga, amaldagi qonunchilikka, mazkur Kelishuv shartlariga, shuningdek umumiy e’tirof etilgan axloq va ish muomalasi qoidalariga muvofiq foydalanish;
+
+  • Servis orqali olingan har qanday ma’lumotning ishonchliligi, dolzarbligi, to‘liqligi va qo‘llanish imkonini, bunday ma’lumotlardan istalgan maqsadda, shu jumladan boshqaruv, yuridik, moliyaviy, tibbiy yoki boshqa qarorlarni qabul qilishda foydalanishdan oldin, bevosita birlamchi Manbaga murojaat qilish orqali mustaqil va to‘liq tekshirish;
+
+  • foydalanilayotgan uskuna, dasturiy ta’minot va aloqa kanallarining Servis texnik talablariga muvofiqligini mustaqil ravishda va o‘z hisobidan ta’minlash;
+
+  • Servisning normal ishlashini buzishga qaratilgan harakatlarga, shu jumladan ortiqcha yuklama yaratish, API’ni chetlab o‘tgan holda avtomatlashtirilgan ma’lumot yig‘ish hamda texnik himoya vositalarini chetlab o‘tishga urinishlarga yo‘l qo‘ymaslik;
+
+  • Servisdan qonunga zid, zararli dasturlarni o‘z ichiga olgan yoki intellektual mulk huquqlarini buzadigan axborotni joylashtirish, tarqatish yoki uzatish uchun foydalanmaslik;
+
+  • Javoblardan foydalanish bilan bog‘liq yuridik, moliyaviy va boshqa xavflarni mustaqil baholash va zarur bo‘lganda tegishli mutaxassislarni jalb qilish;
+
+  • mazkur Kelishuv shartlarini buzish oqibatida Operatorga yetkazilgan zararni 12-bo‘limda nazarda tutilgan tartibda qoplash.
+
+6. SERVISDAN MAQBUL FOYDALANISH
+
+6.1. Servis axborotni qonuniy qidirish, tahliliy ishlar, tadqiqotlar tayyorlash, bibliografiyalar tuzish, tezislarni dastlabki tekshirish va axborot-yordamchi xususiyatdagi boshqa o‘xshash vazifalar uchun mo‘ljallangan.
+
+6.2. Servisdan foydalanishda Foydalanuvchiga quyidagilar qat’iyan taqiqlanadi:
+
+  • O‘zbekiston Respublikasi qonunchiligini, Foydalanuvchi bo‘lib turgan mamlakat qonunchiligini yoki uchinchi shaxslarning huquq va qonuniy manfaatlarini buzish;
+
+  • Servisga davlat, tijorat, bank, tibbiy, advokatlik yoki qonun bilan qo‘riqlanadigan boshqa sirni tashkil etuvchi ma’lumotlarni, shuningdek ularni uzatish va qayta ishlash uchun qonuniy asos bo‘lmagan holda uchinchi shaxslarning shaxsiy ma’lumotlarini yuklash;
+
+  • Servisdan jismoniy shaxslarni noqonuniy profillashtirish, kamsitish, ta’qib qilish, kuzatish yoki anonimligini ochish uchun foydalanish;
+
+  • Servisning texnik cheklovlarini chetlab o‘tish, tizim ko‘rsatmalarini (promptlarni), dastlabki kodni, model vaznlarini, kirish kalitlarini yoki boshqa Foydalanuvchilarning ma’lumotlarini ajratib olishga urinish;
+
+  • Servis mazmunini ommaviy avtomatlashtirilgan tarzda nusxalash, uni uchinchi shaxslarga qayta sotish, shuningdek Operatorning alohida yozma ruxsatisiz olingan materiallar asosida raqobatchi mahsulotlar, ma’lumotlar bazalari yoki hosila servislarni yaratish;
+
+  • Javobni mustaqil o‘tkazilgan va ekspert tomonidan tekshirilgan tadqiqot sifatida ko‘rsatish yoki uni tegishli tekshiruvsiz va shakllantirish Manbasi ko‘rsatilmasdan tarqatish;
+
+  • Servisdan zararli dasturiy ta’minot yaratish yoki tarqatish, firibgarlik harakatlari, spam-xabarlar yuborish, shuningdek har qanday boshqa noqonuniy faoliyat uchun foydalanish;
+
+  • Servisga hayot va sog‘liqqa zarar yetkazish, qurol-yarog‘, giyohvandlik vositalari yoki qonunchilik bilan muomalasi taqiqlangan boshqa kontentni yaratish bo‘yicha ko‘rsatmalar olishga qaratilgan So‘rovlarni yuborish.
+
+6.3. Servis «mavjud holida» va «mavjud bo‘lishiga qarab» shartlarida taqdim etiladi. Qo‘llaniladigan qonunchilik yo‘l qo‘yadigan maksimal darajada Operator har qanday bevosita yoki nazarda tutilgan kafolatlardan, shu jumladan, biroq ular bilan cheklanmagan holda, tijoratga yaroqlilik, muayyan maqsadga muvofiqlik, uchinchi shaxslar huquqlarini buzmaslik va ma’lumotlarning aniqligi haqidagi nazarda tutilgan kafolatlardan voz kechadi.
+
+6.4. Operator Servis uzluksiz, to‘xtovsiz va xatosiz ishlashini, barcha xato va kamchiliklar bartaraf etilishini, Servis Foydalanuvchining istalgan uskuna va dasturiy ta’minoti bilan mos kelishini, mavjud Manbalar korpusi to‘liq va mukammal bo‘lishini, Servisdan foydalanish natijalari muayyan Foydalanuvchining kutishlari va ehtiyojlariga mos kelishini kafolatlamaydi.
+
+6.5. Mazkur bo‘lim shartlarining buzilishi Kelishuvning jiddiy buzilishi hisoblanadi va Operatorga Foydalanuvchining Servisga kirishini oldindan xabardor qilmasdan darhol cheklash, vaqtincha to‘xtatib turish yoki tugatish, shuningdek qonunchilikda nazarda tutilgan tartibda o‘z huquqlarini himoya qilish uchun murojaat etish huquqini beradi.
+
+7. FOYDALANUVCHI KONTENTI
+
+7.1. Foydalanuvchi o‘ziga tegishli Foydalanuvchi kontentiga bo‘lgan barcha huquqlarni saqlab qoladi. Operator Foydalanuvchi kontentiga nisbatan mulk huquqini talab qilmaydi.
+
+7.2. Foydalanuvchi Foydalanuvchi kontentini olish, qayta ishlash va Operatorga uzatishning qonuniyligi, shu jumladan barcha zarur roziliklar, litsenziyalar va huquqiy asoslar mavjudligi, xususan yuklanadigan materiallarda mavjud bo‘lgan uchinchi shaxslarning shaxsiy ma’lumotlariga nisbatan, uchun yakka tartibda to‘liq javobgar bo‘ladi.
+
+7.3. Foydalanuvchi kontentini Servisga uzatish orqali Foydalanuvchi Operatorga bunday kontentni quyidagilar uchun zarur va yetarli hajmda takrorlash, saqlash, formatlash, o‘zgartirish, texnik (vektorli) tasvirlarini yaratish va qayta ishlashga nisbatan butun dunyo hududida amal qiluvchi, mutlaq bo‘lmagan va bepul litsenziya beradi:
+
+  (a) Servis funksiyalarini taqdim etish va Javobni shakllantirish;
+
+  (b) axborot xavfsizligini ta’minlash va suiiste’molliklarning oldini olish;
+
+  (v) texnik yordam ko‘rsatish;
+
+  (g) qonunchilik talablarini bajarish.
+
+Mazkur litsenziya tegishli kontent saqlanadigan muddat davomida amal qiladi va u o‘chirilganda tugaydi, standart aylantirish muddatlarida o‘chiriladigan zaxira nusxalari bundan mustasno.
+
+7.4. Operator amaldagi qonunchilik va Taraflar Kelishuvida nazarda tutilgan shaxsiy ma’lumotlarni himoya qilish talablariga rioya etilishini ta’minlagan holda, Foydalanuvchi kontentini minimal zarur hajmda qayta ishlash uchun subpudratchilar va AI-provayderlarni jalb qilishga haqli.
+
+7.5. Foydalanuvchi So‘rovni qayta ishlash maqsadiga erishish uchun zarur bo‘lmagan ortiqcha identifikatsiya ma’lumotlari va nozik ma’lumotlarni uzatiladigan hujjatlardan mustaqil ravishda chiqarib tashlashi shart.
+
+7.6. Operator mazkur Kelishuv shartlarini, qonunchilikni yoki uchinchi shaxslarning huquqlarini buzadigan har qanday Foydalanuvchi kontentini oldindan xabardor qilish majburiyatisiz qayta ishlashdan bosh tortish, cheklash yoki o‘chirishga haqli.
+
+8. SERVIS TOMONIDAN JAVOBLARNI SHAKLLANTIRISH
+
+Servisdan foydalanish Foydalanuvchi quyida bayon etilgan cheklovlarni o‘qiganini, tushunganini va shartsiz qabul qilganini anglatadi.
+
+8.1. Javoblarning axborot va yordamchi xususiyati
+
+8.1.1. Servis Javoblari ehtimollik xususiyatiga ega mashinaviy o‘qitish modellari va generativ sun’iy intellekt yordamida avtomatik ravishda shakllantiriladi va faqat axborot, tadqiqot hamda yordamchi xususiyatga ega.
+
+8.1.2. Taqdim etiladigan axborot faqat umumiy va ma’lumotnoma xususiyatiga ega. U qonunchilikning rasmiy talqini, yuridik xulosa yoki maslahat, tibbiy tashxis yoki davolashni tayinlash, individual investitsiya, soliq yoki moliyaviy tavsiya, ekspert xulosasi sifatida foydalanish uchun mo‘ljallanmagan hamda Operatorning biror masala bo‘yicha rasmiy pozitsiyasini aks ettirmaydi.
+
+8.1.3. Agar Foydalanuvchiga yuridik, tibbiy, moliyaviy yoki boshqa professional oqibatlarga ega maslahat zarur bo‘lsa, u bunday xizmatlarni ko‘rsatish huquqiga ega tegishli malakali mutaxassisga murojaat qilishi shart.
+
+8.2. Generativ modellarning texnologik cheklovlari
+
+8.2.1. Foydalanuvchi generativ sun’iy intellekt texnologiyalari ehtimollik tabiatiga ko‘ra quyidagilarga yo‘l qo‘yishi mumkinligini tan oladi va tushunadi: faktik xatolar; mavzuning to‘liq yoritilmasligi; Manbalardan noto‘g‘ri yoki buzib iqtibos keltirish; Manba mazmunini noto‘g‘ri talqin qilish; qonunchilik, sud amaliyoti yoki boshqa faktlardagi so‘nggi o‘zgarishlarni aks ettirmaydigan eskirgan ma’lumotlarni taqdim etish; miqdoriy va jadval ma’lumotlarini ajratib olishdagi xatolar; shuningdek shaklan ishonarli, biroq haqiqatga mos kelmaydigan bayonotlar, havolalar yoki iqtiboslarni yaratish (AI gallyutsinatsiyalari).
+
+8.2.2. Javobda Manbaga havola mavjudligi quyidagilarga kafolat bermaydi:
+
+  (a) ko‘rsatilgan Manba keltirilgan bayonotni so‘zma-so‘z yoki mazmunan haqiqatan ham o‘z ichiga olishi;
+
+  (b) Manba Javob olingan vaqtda amalda va dolzarb bo‘lishi;
+
+  (v) Manba ko‘rib chiqilayotgan masala bo‘yicha yagona to‘g‘ri, umumiy e’tirof etilgan yoki rasmiy pozitsiyani aks ettirishi;
+
+  (g) huquq tizimi yoki bilim sohasida bayon etilgan pozitsiyani o‘zgartiradigan yoki rad etadigan boshqa, shu jumladan keyinroq e’lon qilingan Manbalar mavjud emasligi.
+
+8.2.3. Operator Javoblarning aniqligi va ishonchliligini oshirish uchun, shu jumladan mavjud Manbalar bo‘yicha iqtiboslarni tekshirish mexanizmlaridan foydalangan holda, oqilona texnik va tashkiliy choralarni ko‘radi, biroq sun’iy intellekt texnologiyalarining hozirgi rivojlanish darajasiga xos obyektiv cheklovlar sababli xatolarning to‘liq yo‘qligini kafolatlamaydi va kafolatlay olmaydi.
+
+8.3. Foydalanuvchining tekshirish majburiyati
+
+8.3.1. Foydalanuvchi Servis orqali olingan har qanday ma’lumotning ishonchliligi, dolzarbligi, to‘liqligi va qo‘llanish imkonini, ushbu ma’lumotlardan istalgan maqsadda, shu jumladan boshqaruv, yuridik, moliyaviy, tibbiy yoki boshqa qarorlarni qabul qilishda foydalanishdan oldin, bevosita birlamchi Manbaga murojaat qilish orqali mustaqil va to‘liq tekshirishi shart.
+
+8.3.2. Foydalanuvchi yoki uchinchi shaxslarning hayoti, sog‘lig‘i, erkinligi, mol-mulki yoki huquqlari uchun jiddiy xavf tug‘diradigan qarorlarni faqat Servis Javobiga asoslanib, tegishli ma’lumotlarni mustaqil tekshirmasdan va zarur bo‘lganda malakali mutaxassis bilan maslahatlashmasdan qabul qilish taqiqlanadi.
+
+8.3.3. Operator muayyan masala bo‘yicha Foydalanuvchining professional maslahatchisi bo‘lmagan va Javob Foydalanuvchi ishining barcha holatlari o‘rganilishi natijasida taqdim etilgan individual maslahat bo‘lmagan darajada, muayyan Javob mazmuniga nisbatan Operator va Foydalanuvchi o‘rtasida haq evaziga maslahat xizmatlari ko‘rsatish shartnomasi bo‘yicha munosabatlar yuzaga kelmaydi.
+
+8.4. Foydalanuvchi Operatorga quyidagilarni bildiradi va kafolatlaydi:
+
+  • u to‘liq muomala layoqatiga va mazkur Kelishuvni tuzish huquqiga ega;
+
+  • ro‘yxatdan o‘tishda taqdim etilgan barcha ma’lumotlar ishonchli;
+
+  • Servisga uzatiladigan Foydalanuvchi kontentiga nisbatan barcha zarur huquqlarga ega va uni uzatish uchinchi shaxslarning huquqlarini buzmaydi;
+
+  • Foydalanuvchi Servisdan mazkur Kelishuv va qo‘llaniladigan qonunchilikka muvofiq foydalanadi.
+
+8.5. Javoblar ularning aniqligi, to‘liqligi, dolzarbligi, tijorat qiymati yoki Foydalanuvchining muayyan maqsadiga muvofiqligiga doir hech qanday bevosita yoki nazarda tutilgan kafolatlarsiz taqdim etiladi.
+
+9. INTELLEKTUAL MULK
+
+9.1. CiteX Servisini tashkil etuvchi dasturiy ta’minot, algoritmlar, foydalanuvchi interfeysi, ma’lumotlar bazalarining tuzilishi va arxitekturasi, dizayn, tovar belgilari, firma nomi, domen nomi, hujjatlar va boshqa intellektual mulk obyektlariga bo‘lgan mutlaq huquqlar Operatorga va/yoki uning litsenziarlariga tegishli bo‘lib, O‘zbekiston Respublikasining intellektual mulk to‘g‘risidagi qonunchiligi hamda qo‘llaniladigan xalqaro shartnomalar bilan himoya qilinadi.
+
+9.2. Servis Javoblarni shakllantirish uchun foydalanadigan birlamchi Manbalarga bo‘lgan huquqlar ularning huquq egalarida saqlanadi. Manbadan parchalar, iqtiboslar yoki havolalarni o‘z ichiga olgan Javobdan foydalanish huquqini berish Foydalanuvchiga Manbaning to‘liq matniga nisbatan hech qanday huquqni, shuningdek undan tijorat maqsadida foydalanish, uni tarqatish yoki mualliflik huquqi to‘g‘risidagi qonunchilik yo‘l qo‘yadigan doiradan tashqarida takrorlash huquqini (shu jumladan axborot, ilmiy, o‘quv yoki munozaraviy maqsadlarda iqtibos keltirish normalarini) bermaydi.
+
+9.3. Foydalanuvchi olingan Javobdan qo‘llaniladigan qonunchilik yo‘l qo‘yadigan doirada shaxsiy, o‘quv yoki professional maqsadlarda, iqtibos keltirilgan Manbalarga nisbatan uchinchi shaxslarning huquqlariga, shu jumladan qonun talab qilgan hollarda muallif va olingan manbani ko‘rsatish talabiga majburiy rioya qilgan holda foydalanishga haqli.
+
+9.4. Mazkur Kelishuv Foydalanuvchiga Operatorning tovar belgilari, logotiplari va boshqa individuallashtirish vositalaridan alohida yozma roziliksiz foydalanish huquqini bermaydi.
+
+9.5. Operator muayyan Foydalanuvchi tashabbusi bilan joylashtirilgan yoki yaratilgan kontent uchinchi shaxsning intellektual mulk huquqlarini buzayotgani haqida asoslantirilgan e’tiroz olgan taqdirda, agar bu qonunchilik talablariga yoki tekshiruv manfaatlariga zid bo‘lmasa, Foydalanuvchini oqilona muddatda xabardor qilgan holda tegishli kontentni o‘chirish va holatlar aniqlashtirilgunga qadar Foydalanuvchining kirishini cheklashga haqli.
+
+10. SHAXSIY MA’LUMOTLARNI QAYTA ISHLASH
+
+10.1. Foydalanuvchining shaxsiy ma’lumotlari Operator tomonidan O‘zbekiston Respublikasi qonunchiligiga, shuningdek Kelishuvning ajralmas qismi hisoblangan Maxfiylik siyosati va Foydalanuvchidan olingan roziliklar shartlariga muvofiq qayta ishlanadi.
+
+10.2. Foydalanuvchi So‘rov mazmunining bir qismi va tizim tomonidan tanlangan kontekst, shu jumladan O‘zbekiston Respublikasi hududidan tashqarida joylashgan tashqi AI-provayderlar va bulutli infratuzilma hamkorlariga, Javobni shakllantirish uchun minimal zarur hajmda, bunday oluvchi shaxsiy ma’lumotlarni yetarli darajada himoya qilishi yoki qonunchilikda nazarda tutilgan transchegaraviy uzatishning boshqa qonuniy asosi mavjud bo‘lishi sharti bilan uzatilishi mumkinligi haqida xabardor qilingan va bunga rozilik bildiradi.
+
+10.3. Qayta ishlash maqsadlari, qayta ishlanadigan ma’lumotlar toifalari, saqlash muddatlari, shaxsiy ma’lumotlar subyektining huquqlari va ularni amalga oshirish tartibining batafsil ro‘yxati alohida Maxfiylik siyosatida belgilanadi.
+
+10.4. Cookie-fayllar va o‘xshash texnologiyalardan foydalanish alohida Cookie Policy’ga muvofiq amalga oshiriladi, shu jumladan Foydalanuvchining brauzer yoki Servis interfeysi orqali cookie sozlamalarini boshqarish huquqini nazarda tutadi.
+
+11. MAXFIYLIK
+
+11.1. Har bir Taraf boshqa Tarafdan olingan va maxfiy deb belgilangan yoki o‘z xususiyatiga ko‘ra maxfiy bo‘lgan axborotning (shu jumladan ommaga ochiq bo‘lmagan texnik, tijorat va moliyaviy ma’lumotlarning) maxfiyligini saqlash hamda qonunchilikda nazarda tutilgan hollar bundan mustasno, boshqa Tarafning roziligisiz uni uchinchi shaxslarga oshkor qilmaslik majburiyatini oladi.
+
+11.2. Maxfiylik majburiyatlari quyidagi axborotga tatbiq etilmaydi: qabul qiluvchi Tarafning aybisiz ommaga ochiq bo‘lib qolgan; maxfiylik majburiyatisiz uchinchi shaxsdan qonuniy ravishda olingan; qabul qiluvchi Taraf tomonidan mustaqil ishlab chiqilgan; yoki vakolatli davlat organining majburiy talabi asosida oshkor etilishi lozim bo‘lgan axborot.
+
+12. TARAFLARNING JAVOBGARLIGI
+
+12.1. Operator hech qanday holatda Foydalanuvchi va Foydalanuvchining harakatlari/harakatsizligi oqibatida huquqlari buzilgan uchinchi shaxslar oldida quyidagilar uchun javobgar bo‘lmaydi: boy berilgan foyda; bilvosita, tasodifiy, jarima xususiyatidagi yoki maxsus zararlar; ma’lumotlar, ishchanlik obro‘si, kutilgan tejashlarning yo‘qolishi; Servis va Javoblardan foydalanish, foydalanishning imkonsizligi yoki foydalanish natijalari oqibatida yuzaga kelgan zararlar — talabning huquqiy asosidan (shartnoma, delikt, kafolat yoki boshqa asos) qat’i nazar va Operator bunday zararlar yuz berishi mumkinligi haqida xabardor qilingan bo‘lsa ham.
+
+12.2. Operator Foydalanuvchi tomonidan Javob asosida mazkur Kelishuvda nazarda tutilgan tegishli mustaqil tekshiruvsiz qabul qilingan qarorlar, amalga oshirilgan harakatlar yoki harakatsizlik uchun javobgar bo‘lmaydi.
+
+12.3. Operator nazoratida bo‘lmagan tashqi Manbalarning mazmuni, aniqligi, to‘liqligi, mavjudligi, o‘zgarishi yoki mavjud bo‘lishdan to‘xtashi, shuningdek bunday Manbalardan foydalanish, ularning o‘zgarishi yoki mavjud emasligi oqibatida yuzaga kelgan har qanday zararlar uchun javobgar bo‘lmaydi.
+
+12.4. Agar majburiyatlarning bajarilmasligi yoki lozim darajada bajarilmasligi uchinchi shaxslarning, shu jumladan AI-provayderlarning Operator nazoratidan tashqaridagi qismdagi noqonuniy harakatlari bilan bog‘liq bo‘lsa va Operator bunday kontragentlarni tanlashda oqilona ehtiyotkorlik ko‘rsatgan bo‘lsa, Operator buning uchun javobgar bo‘lmaydi.
+
+12.5. Foydalanuvchi quyidagilar oqibatida yuzaga kelgan har qanday e’tirozlar, talablar, zararlar va xarajatlar (shu jumladan yuridik vakillik uchun oqilona xarajatlar) bo‘yicha Operator, uning mansabdor shaxslari, xodimlari, affillangan shaxslari va pudratchilariga zararni qoplash va ularni javobgarlikdan himoya qilish majburiyatini oladi:
+
+  • Foydalanuvchi tomonidan mazkur Kelishuv shartlarining buzilishi;
+
+  • Foydalanuvchi kontentini uzatishda Foydalanuvchi tomonidan uchinchi shaxslarning huquqlari, shu jumladan intellektual mulk huquqlari va shaxsiy ma’lumotlarga bo‘lgan huquqlarning buzilishi;
+
+  • Taraflar Kelishuvida nazarda tutilgan tegishli tekshiruvsiz Foydalanuvchi tomonidan Servis Javoblaridan foydalanish;
+
+  • Foydalanuvchining Hisob qaydnomasidan foydalanib sodir etgan noqonuniy harakatlari, shu jumladan kirish rekvizitlarining maxfiyligiga doir talablar Foydalanuvchi tomonidan bajarilmagani sababli bunday harakatlar uchinchi shaxs tomonidan sodir etilgan hollar.
+
+12.6. Mazkur majburiyat Kelishuvning amal qilishi qanday sababga ko‘ra tugatilganidan qat’i nazar, u tugatilganidan keyin ham o‘z kuchini saqlaydi.
+
+13. YENGIB BO‘LMAYDIGAN KUCH HOLATLARI
+
+13.1. Agar Kelishuv bo‘yicha majburiyatlarning to‘liq yoki qisman bajarilmasligi yengib bo‘lmaydigan kuch (fors-major) holatlari, shu jumladan, biroq ular bilan cheklanmagan holda, tabiiy ofatlar, harbiy harakatlar, terrorchilik harakatlari, epidemiyalar, davlat hokimiyati organlarining qarorlari, elektr, issiqlik yoki suv ta’minoti tizimlaridagi avariyalar, Internet tarmog‘idagi keng ko‘lamli uzilishlar, axborot infratuzilmasiga hujumlar, shuningdek Operatorga bog‘liq bo‘lmagan uchinchi tomon AI-provayderlari va bulutli provayderlar infratuzilmasi hamda modellaridagi uzilishlar va nosozliklar natijasida yuzaga kelgan bo‘lsa, Taraflar javobgarlikdan ozod qilinadi.
+
+13.2. Majburiyatlarni bajarish imkonsiz bo‘lib qolgan Taraf bu haqda boshqa Tarafni oqilona muddatda xabardor qilishi shart.
+
+14. KIRISHNI TO‘XTATIB TURISH VA KELISHUVNI BEKOR QILISH
+
+14.1. Foydalanuvchi shaxsiy kabinetdagi tegishli funksiyadan foydalanib o‘z Hisob qaydnomasini o‘chirish orqali istalgan vaqtda Servisdan foydalanishni to‘xtatishga haqli.
+
+14.2. Operator quyidagi hollarda Foydalanuvchining Servisga kirishini bir tomonlama tartibda cheklash, vaqtincha to‘xtatib turish yoki Kelishuvning amal qilishini to‘liq tugatishga haqli:
+
+  (a) Foydalanuvchi mazkur Kelishuv shartlarini buzganida;
+
+  (b) noqonuniy faoliyat mavjudligi haqida asoslantirilgan gumonlar yuzaga kelganida;
+
+  (v) Foydalanuvchi xizmatlar haqini belgilangan muddatda to‘lamaganida;
+
+  (g) vakolatli davlat organining qonuniy talabi kelib tushganida;
+
+  (d) Servis, boshqa Foydalanuvchilar yoki uchinchi shaxslar xavfsizligiga tahdid yuzaga kelganida.
+
+(a) va (v) holatlarida Operator, bu imkoniyat mavjud bo‘lsa va qo‘shimcha xavf tug‘dirmasa, Foydalanuvchini oldindan xabardor qiladi va qoidabuzarlikni bartaraf etish uchun oqilona muddat beradi; xavfsizlikka jiddiy tahdid mavjud bo‘lsa yoki qo‘pol qoidabuzarlik alomatlari aniqlansa, kirish oldindan xabardor qilmasdan darhol cheklanishi mumkin.
+
+14.3. Kelishuvning bekor qilinishi Foydalanuvchini bekor qilish paytigacha yuzaga kelgan majburiyatlarni, shu jumladan ko‘rsatilgan xizmatlar uchun haq to‘lash va zararni qoplash majburiyatlarini bajarishdan ozod qilmaydi.
+
+16. KELISHUV SHARTLARINI O‘ZGARTIRISH
+
+16.1. Operator mazkur Kelishuv va Qo‘shimcha hujjatlar shartlariga bir tomonlama tartibda o‘zgartirishlar kiritishga haqli. Amaldagi tahrir kuchga kirish sanasi ko‘rsatilgan holda Servis saytida e’lon qilinadi.
+
+16.2. O‘zgartirishlar kuchga kirganidan keyin Servisdan foydalanishni davom ettirish Kelishuvning yangi tahririni qabul qilish hisoblanadi. Foydalanuvchi o‘zgartirishlarga rozi bo‘lmasa, Servisdan foydalanishni to‘xtatishi shart.
+
+17. NIZOLARNI HAL ETISH VA QO‘LLANILADIGAN HUQUQ
+
+17.1. Mazkur Kelishuv O‘zbekiston Respublikasi qonunchiligiga muvofiq tartibga solinadi va talqin qilinadi.
+
+17.2. Kelishuvni bajarish bilan bog‘liq e’tirozlar va murojaatlar Taraflarning elektron pochta manzillariga yuboriladi. E’tirozni ko‘rib chiqish muddati Operator uni olgan paytdan boshlab 30 (o‘ttiz) kalendar kunni tashkil etadi.
+
+17.3. Taraflar Kelishuvdan kelib chiqadigan yoki u bilan bog‘liq nizo va kelishmovchiliklarni sudgacha (talabnoma tartibida) hal etish uchun barcha oqilona choralarni ko‘rish majburiyatini oladilar.
+
+17.4. Nizoni belgilangan muddatda talabnoma tartibida hal etish imkoni bo‘lmagan taqdirda, nizo O‘zbekiston Respublikasi protsessual qonunchiligiga muvofiq Operator joylashgan joydagi sudda ko‘rib chiqiladi.
+
+18. BOSHQA SHARTLAR
+
+18.1. Kelishuvning alohida qoidasi haqiqiy emas deb topilishi uning boshqa qoidalarining haqiqiy emasligiga olib kelmaydi.
+
+18.2. Operator Kelishuv bo‘yicha o‘z huquq va majburiyatlarini, shu jumladan qayta tashkil etish, biznesni yoki uning bir qismini sotish munosabati bilan, Foydalanuvchini xabardor qilgan holda uchinchi shaxsga o‘tkazishga (ustupka qilishga) haqli. Foydalanuvchi Operatorning oldindan yozma roziligisiz Kelishuv bo‘yicha o‘z huquq va majburiyatlarini uchinchi shaxslarga o‘tkazishga haqli emas.
+
+18.3. Kelishuv doirasidagi barcha xabarnomalar Operator tomonidan Foydalanuvchi mazkur Kelishuvda ko‘rsatgan elektron pochta manziliga yuboriladi va yuborilgan paytdan boshlab 24 (yigirma to‘rt) soat ichida Foydalanuvchi tomonidan olingan hisoblanadi.
+
+18.4. Kelishuv Foydalanuvchi Servisda ro‘yxatdan o‘tgan kundan boshlab kuchga kiradi.
+
+18.5. Quyidagilar Kelishuvning ajralmas tarkibiy qismlari hisoblanadi:
+
+  • Maxfiylik siyosati;
+
+  • Shaxsiy ma’lumotlarni qayta ishlash va transchegaraviy uzatishga rozilik;
+
+  • Cookie Policy;
+
+  • alohida funksiyalar, hududlar yoki Tarif rejalariga tatbiq etiladigan har qanday qo‘shimcha shartlar (keyingi o‘rinlarda birgalikda — «Qo‘shimcha hujjatlar»).
+
+Kelishuv matni va Qo‘shimcha hujjat o‘rtasida qarama-qarshilik mavjud bo‘lsa, tegishli maxsus masalani tartibga soluvchi qismda Qo‘shimcha hujjat ustuvor kuchga ega bo‘ladi.
+
+18.6. Mazkur Kelishuv Qo‘shimcha hujjatlar bilan birgalikda Taraflarning tartibga solish predmeti bo‘yicha to‘liq kelishuvini tashkil etadi va Taraflarning ushbu masala bo‘yicha barcha oldingi kelishuvlari, muzokaralari va yozishmalarini almashtiradi.

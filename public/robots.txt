@@ -1,0 +1,20 @@
+User-agent: *
+Allow: /
+Allow: /articles
+Allow: /journals
+Allow: /authors
+Allow: /blog
+Allow: /about
+Allow: /categories
+Allow: /organizations
+
+Disallow: /admin
+Disallow: /api/
+Disallow: /profile
+Disallow: /checkout
+Disallow: /ai-chat
+
+Sitemap: https://inlibrary.sbs/sitemap.xml
+
+# InLibrary - Scientific Digital Library
+# Contact: info@inscience.uz

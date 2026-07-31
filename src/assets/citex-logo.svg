@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 700 240" fill="none">
+  <g font-family="Inter, 'Helvetica Neue', Arial, sans-serif" font-weight="900"
+     font-size="210" letter-spacing="-10" fill="#0a1f3d">
+    <text x="0" y="190">Cite</text>
+  </g>
+
+  <!-- X — split: правая half сдвинута на 6px вправо, минимальный зазор -->
+  <g transform="translate(415, 35)">
+    <!-- ↘ navy левая половина -->
+    <path d="M 0 0 L 55 0 L 190 175 L 135 175 Z" fill="#0a1f3d"/>
+    <!-- ↙ blue правая половина -->
+    <path d="M 215 0 L 160 0 L 25 175 L 80 175 Z" fill="#1f5dff" transform="translate(6, 0)"/>
+  </g>
+
+  <!-- " — кавычки крупнее, ближе к X, лёгкий наклон -->
+  <g transform="translate(625, 30) skewX(-6)">
+    <rect x="0"  y="0" width="18" height="50" rx="3" fill="#0a1f3d"/>
+    <rect x="28" y="0" width="18" height="50" rx="3" fill="#1f5dff"/>
+  </g>
+</svg>

@@ -1,0 +1,341 @@
+1. GENERAL PROVISIONS
+
+1.1. This User Agreement (the “Agreement”) constitutes a public offer and governs the relationship between IN SCIENCE LLC, acting pursuant to the Charter (the “Operator”), on the one part, and an individual or legal entity that has obtained access to the Service by registering on the Website (the “User”), on the other part. The Operator and the User are hereinafter jointly referred to as the “Parties” and individually as a “Party”, and enter into this Agreement in relation to the User’s use of the CiteX Website.
+
+1.2. “Service” means the collection of the website available at CITEX.UZ, mobile and desktop applications, application programming interfaces (APIs), and other related digital products and features provided under the CiteX trademark/designation.
+
+1.3. CiteX is an information and analytical system that uses search and data-retrieval technologies, machine-learning methods, and generative artificial intelligence to automatically generate responses to User Requests on the basis of Sources available to the Service at the time the Request is processed.
+
+1.4. This Agreement shall be deemed entered into and accepted by the User in full, without any claims, reservations, or qualifications, upon the User’s performance of any of the following actions, whichever occurs first:
+
+(a) clicking the “Register”, “Continue”, “I Accept”, “Pay”, or any other button with a similar meaning;
+
+(b) ticking a separate box confirming acceptance of the terms of this Agreement; or
+
+(c) actually using any feature of the Service after the User has been given an opportunity to review the text of this Agreement through a direct link.
+
+The foregoing actions shall have the same legal effect as the User’s handwritten signature on this Agreement.
+
+2. TERMS AND DEFINITIONS
+
+Unless the context expressly requires otherwise, the terms used in this Agreement shall have the following meanings:
+
+User means any individual or legal entity that has registered, obtained access to the Service, and/or uses its functionality in any manner, including through trial access.
+
+Account means the User’s account within the Service, identified by an email address, telephone number, or a third-party single sign-on service.
+
+Request means any text, file, image, voice message, metadata, or other information submitted by the User to the Service for the purpose of obtaining a Response.
+
+Response means the result of automated processing of a Request by the Service, including text, links to Sources, quotations, extracted data, generated summaries, tables, and other materials produced using generative artificial intelligence and/or machine-learning methods.
+
+Source means any document, publication, regulatory legal act, judicial act, database, or other material accessible to the Service and used to generate a Response.
+
+User Content means any information, data, files, and materials submitted by the User to the Service as a Request or otherwise.
+
+AI Provider means a third-party provider of artificial-intelligence models, computing infrastructure, cloud services, or APIs engaged by the Operator to support the operation of the Service.
+
+Plan means the terms and conditions of paid use of the Service, including the price, scope, and access period, as published on the Operator’s website.
+
+AI Hallucination means output produced by a generative model and presented as a factual statement, link, or quotation, but which is not supported by the actual content of the specified Source or is not connected to any real Source.
+
+3. ACCESS TO THE SERVICE
+
+3.1. Registration
+
+3.1.1. To use the full functionality of the Service, the User must create an Account and provide truthful, accurate, and up-to-date information requested by the Service.
+
+Trial features of the Service may be used without registration to the extent determined by the Operator at its discretion.
+
+3.1.2. The User bears full responsibility for safeguarding the access credentials for the Account, including the login, password, and API tokens, and must immediately notify the Operator of any unauthorised access or suspected compromise of the Account.
+
+The Operator shall not be liable for losses resulting from use of the Account by third parties where the User fails to notify, or delays notifying, the Operator.
+
+3.1.3. One Account is intended for use by one User unless otherwise expressly provided by the terms of a corporate or team Plan.
+
+Providing access credentials to third parties, or using shared access to circumvent Plan limits, shall constitute a material breach of this Agreement and entitle the Operator to terminate the Agreement unilaterally.
+
+3.2. Scope of Rights Granted
+
+3.2.1. Subject to the User’s compliance with this Agreement, the Operator grants the User a limited, revocable, non-exclusive, non-transferable, and non-sublicensable right to access and use the Service solely for the purposes permitted by this Agreement and within the scope of the selected Plan.
+
+3.2.2. This Agreement does not transfer to the User any rights in the Operator’s software, algorithms, databases, documentation, or other intellectual-property assets.
+
+3.3. Technical and Age Restrictions
+
+3.3.1. The Operator may, at its discretion, introduce or modify technical limits, including limits on the number of Requests, processing speed, and uploaded-file size; suspend access for maintenance or information-security purposes; and suspend access in other cases provided by the laws of the Republic of Uzbekistan, without prior notice where such notice is technically impossible or unreasonable due to the urgency of the measures being taken.
+
+3.3.2. The Service is not intended for independent use by persons under 16 years of age.
+
+Such persons may use the Service only under the supervision and with the consent of a parent or other legal representative, who shall bear full responsibility for such use.
+
+3.3.3. The Operator does not verify Users’ ages and relies on the representations made during registration. Knowingly providing false age information constitutes a breach of this Agreement.
+
+4. PLANS
+
+4.1. Payment Procedure
+
+4.1.1. The price of paid Plans, the scope of rights granted under them, and the billing period shall be communicated to the User before an order is placed and/or payment details are entered.
+
+4.1.2. Payment shall be made on a 100% advance-payment basis. The Operator’s obligation to provide access to paid functionality arises after receipt of the full payment amount.
+
+4.1.3. Payments may be processed through independent payment aggregators and banks. The Operator does not store or process the User’s full payment-card details and shall not be liable for failures, errors, or data breaches occurring on the side of a payment aggregator.
+
+4.2. Automatic Renewal
+
+4.2.1. An automatically renewing subscription shall be activated only after the User gives explicit consent by ticking a separate box when placing the order. The fee for the next billing period shall be charged automatically upon expiry of the current period unless the User cancels automatic renewal in the manner specified in the personal account no later than 24 (twenty-four) hours before the end of the current period.
+
+4.2.2. The Operator shall notify the User of an upcoming charge no later than 3 (three) calendar days before the intended date on which the fee for the selected Plan is charged.
+
+4.3. Refunds
+
+4.3.1. If the User terminates this Agreement before the end of a paid period, no refund shall be made for the unused remainder of that period.
+
+4.4. Price Changes
+
+4.4.1. The Operator may unilaterally change the prices and composition of Plans. A price change shall not affect the current billing period already paid for. The new price shall apply from the next billing period, provided that the User is notified at least 10 (ten) calendar days in advance.
+
+5. USER RIGHTS AND OBLIGATIONS
+
+5.1. The User has the right to:
+
+• use the functionality of the Service within the scope of the selected Plan for personal or professional purposes that do not conflict with this Agreement or the laws of the Republic of Uzbekistan;
+
+• receive technical support in the manner and to the extent established for the relevant Plan; and
+
+• stop using the Service at any time and request deletion of the Account in accordance with the Privacy Policy.
+
+5.2. The User must:
+
+• provide truthful, accurate, and complete information during registration and keep such information up to date;
+
+• use the Service solely in accordance with its intended purpose, applicable law, this Agreement, and generally accepted standards of morality and business practice;
+
+• independently and fully verify the accuracy, currency, completeness, and applicability of any information obtained through the Service by referring directly to the original Source before using such information for any purpose, including making managerial, legal, financial, medical, or other decisions;
+
+• ensure, independently and at the User’s own expense, that the equipment, software, and communication channels used by the User meet the technical requirements of the Service;
+
+• refrain from actions aimed at disrupting the normal operation of the Service, including creating excessive load, performing automated data collection outside the API, or attempting to circumvent technical safeguards;
+
+• not use the Service to upload, distribute, or transmit unlawful information, malicious software, or information that infringes intellectual-property rights;
+
+• independently assess the legal, financial, and other risks associated with using Responses and, where necessary, engage appropriately qualified specialists; and
+
+• compensate the Operator for losses caused by a breach of this Agreement in accordance with Section 12.
+
+6. ACCEPTABLE USE OF THE SERVICE
+
+6.1. The Service is intended for lawful information retrieval, analytical work, research preparation, bibliography compilation, preliminary verification of propositions, and other similar informational and auxiliary tasks.
+
+6.2. When using the Service, the User is expressly prohibited from:
+
+• violating the laws of the Republic of Uzbekistan, the laws of the country in which the User is located, or the rights and legitimate interests of third parties;
+
+• uploading to the Service information constituting a state, commercial, banking, medical, attorney-client, or other secret protected by law, or personal data of third parties, without a lawful basis for its transfer and processing;
+
+• using the Service for unlawful profiling, discrimination, harassment, surveillance, or de-anonymisation of individuals;
+
+• attempting to circumvent technical restrictions of the Service or extract system instructions (prompts), source code, model weights, access keys, or data of other Users;
+
+• engaging in mass automated copying of Service content, reselling such content to third parties, or creating competing products, databases, or derivative services based on materials obtained through the Service without the Operator’s separate written permission;
+
+• presenting a Response as independently conducted and expert-verified research, or distributing it without appropriate verification and attribution to the source from which it was generated;
+
+• using the Service to create or distribute malicious software, carry out fraudulent activities, send spam, or engage in any other unlawful activity; or
+
+• submitting Requests intended to obtain instructions for causing harm to life or health, creating weapons or narcotic substances, or producing other content whose circulation is prohibited by law.
+
+6.3. The Service is provided on an “as is” and “as available” basis. To the maximum extent permitted by applicable law, the Operator disclaims all warranties, whether express or implied, including, without limitation, implied warranties of merchantability, fitness for a particular purpose, non-infringement of third-party rights, and data accuracy.
+
+6.4. The Operator does not warrant that the Service will operate continuously, without interruption, or free of errors; that all errors and defects will be corrected; that the Service will be compatible with any User equipment or software; that the corpus of available Sources will be exhaustive or complete; or that the results of using the Service will meet the expectations or needs of any particular User.
+
+6.5. A breach of this Section constitutes a material breach of this Agreement and entitles the Operator, immediately and without prior notice, to restrict, suspend, or terminate the User’s access to the Service and to seek protection of its rights in accordance with applicable law.
+
+7. USER CONTENT
+
+7.1. The User retains all rights in User Content belonging to the User. The Operator does not claim ownership of User Content.
+
+7.2. The User is solely responsible for the lawfulness of obtaining, processing, and transferring User Content to the Operator, including obtaining all necessary consents, licences, and legal grounds, including in relation to third-party personal data contained in uploaded materials.
+
+7.3. By submitting User Content to the Service, the User grants the Operator a non-exclusive, worldwide, royalty-free licence to reproduce, store, format, transform, create technical (vector) representations of, and process such content to the extent necessary and sufficient to:
+
+(a) provide the functionality of the Service and generate a Response;
+
+(b) ensure information security and prevent abuse;
+
+(c) provide technical support; and
+
+(d) comply with legal requirements.
+
+This licence shall remain effective for the period during which the relevant content is stored and shall terminate upon its deletion, except for backup copies deleted in accordance with standard rotation periods.
+
+7.4. The Operator may engage subcontractors and AI Providers to process User Content to the minimum extent necessary, while ensuring compliance with applicable personal-data-protection requirements established by law and by the Parties’ agreements.
+
+7.5. The User must independently remove from submitted documents any excessive identifying data and sensitive information that is not necessary for achieving the purpose of processing the Request.
+
+7.6. Without being required to provide prior notice, the Operator may refuse to process, restrict, or delete any User Content that violates this Agreement, applicable law, or the rights of third parties.
+
+8. GENERATION OF RESPONSES BY THE SERVICE
+
+Use of the Service means that the User has read, understood, and unconditionally accepted the limitations set out below.
+
+8.1. Informational and Auxiliary Nature of Responses
+
+8.1.1. Responses are generated automatically by the Service using probabilistic machine-learning models and generative artificial intelligence and are intended solely for informational, research, and auxiliary purposes.
+
+8.1.2. The information provided is general and for reference purposes only. It is not intended to be used as an official interpretation of law; a legal opinion or legal advice; a medical diagnosis or treatment prescription; personalised investment, tax, or financial advice; an expert opinion; or a statement of the Operator’s official position on any matter.
+
+8.1.3. If the User requires advice that may have legal, medical, financial, or other professional consequences, the User must consult an appropriately qualified professional authorised to provide such services.
+
+8.2. Technological Limitations of Generative Models
+
+8.2.1. The User acknowledges and understands that, due to the probabilistic nature of generative artificial-intelligence technologies, they may produce factual errors; incomplete treatment of a subject; incorrect or distorted quotations from Sources; erroneous interpretation of Source content; outdated information that does not reflect recent changes in legislation, judicial practice, or other facts; errors in quantitative and tabular data extraction; and statements, links, or quotations that appear plausible in form but are factually inaccurate (AI Hallucinations).
+
+8.2.2. The inclusion of a link to a Source in a Response does not guarantee that:
+
+(a) the specified Source actually contains the stated proposition verbatim or in substance;
+
+(b) the Source is valid and current at the time the Response is received;
+
+(c) the Source reflects the only correct, generally accepted, or official position on the matter under consideration; or
+
+(d) there are no other Sources within the relevant legal system or field of knowledge, including later Sources, that modify or refute the stated position.
+
+8.2.3. The Operator takes reasonable technical and organisational measures to improve the accuracy and reliability of Responses, including mechanisms for verifying quotations against available Sources. However, due to the objective limitations of the current state of artificial-intelligence technology, the Operator does not and cannot guarantee the complete absence of errors.
+
+8.3. User’s Verification Obligation
+
+8.3.1. The User must independently and fully verify the accuracy, currency, completeness, and applicability of any information obtained through the Service by referring directly to the original Source before using such information for any purpose, including making managerial, legal, financial, medical, or other decisions.
+
+8.3.2. The User must not make decisions involving a material risk to the life, health, liberty, property, or rights of the User or any third party solely on the basis of a Response, without independently verifying the relevant information and, where necessary, consulting an appropriately qualified professional.
+
+8.3.3. To the extent that the Operator is not the User’s professional adviser on a specific matter and a Response is not personalised advice provided after consideration of all circumstances of the User’s case, no contractual relationship for the provision of paid advisory services arises between the Operator and the User in relation to the content of a particular Response.
+
+8.4. The User represents and warrants to the Operator that the User:
+
+• has full legal capacity and authority to enter into this Agreement;
+
+• has provided truthful information during registration;
+
+• holds all rights necessary in relation to User Content submitted to the Service, and that its submission does not infringe the rights of third parties; and
+
+• will use the Service in accordance with this Agreement and applicable law.
+
+8.5. Responses are provided without any warranty, express or implied, as to their accuracy, completeness, currency, commercial value, or fitness for the User’s particular purpose.
+
+9. INTELLECTUAL PROPERTY
+
+9.1. Exclusive rights in the software, algorithms, user interface, database structure and architecture, design, trademarks, trade name, domain name, documentation, and other intellectual-property assets comprising the CiteX Service belong to the Operator and/or its licensors and are protected by the intellectual-property laws of the Republic of Uzbekistan and applicable international treaties.
+
+9.2. Rights in the original materials (Sources) used by the Service to generate Responses remain with their respective rights holders. Providing access to a Response containing extracts, quotations, or links to a Source does not transfer to the User any rights in the full text of that Source or any right to use it commercially, distribute it, or reproduce it beyond the limits permitted by copyright law, including provisions governing quotation for informational, scientific, educational, or polemical purposes.
+
+9.3. The User may use a Response for personal, educational, or professional purposes to the extent permitted by applicable law, subject to mandatory compliance with third-party rights in the cited Sources, including attribution of the author and the source of the material where required by law.
+
+9.4. This Agreement does not grant the User any right to use the Operator’s trademarks, logos, or other means of identification without separate written consent.
+
+9.5. If the Operator receives a substantiated claim that content posted or generated at the initiative of a particular User infringes a third party’s intellectual-property rights, the Operator may remove the relevant content and restrict the User’s access while the circumstances are investigated. The Operator shall notify the User within a reasonable period unless doing so would conflict with legal requirements or the interests of an investigation.
+
+10. PROCESSING OF PERSONAL DATA
+
+10.1. The Operator shall process the User’s personal data in accordance with the laws of the Republic of Uzbekistan, the Privacy Policy, and the consents obtained from the User, which form an integral part of this Agreement.
+
+10.2. The User is informed and consents that part of the content of a Request and the context selected by the system may be transferred to external AI Providers and cloud-infrastructure partners, including those located outside the Republic of Uzbekistan, to the minimum extent necessary to generate a Response, provided that the recipient ensures an adequate level of personal-data protection or that the cross-border transfer is made on another lawful basis prescribed by applicable law.
+
+10.3. A detailed list of processing purposes, categories of data processed, retention periods, data-subject rights, and procedures for exercising those rights is set out in a separate Privacy Policy.
+
+10.4. Cookies and similar technologies shall be used in accordance with a separate Cookie Policy, including the User’s right to manage cookie settings through the browser or Service interface.
+
+11. CONFIDENTIALITY
+
+11.1. Each Party shall keep confidential any information received from the other Party that is designated as confidential or is confidential by its nature, including non-public technical, commercial, and financial information, and shall not disclose it to third parties without the other Party’s consent, except as required by law.
+
+11.2. Confidentiality obligations shall not apply to information that: becomes publicly available through no fault of the receiving Party; was lawfully obtained from a third party without a confidentiality obligation; was independently developed by the receiving Party; or must be disclosed pursuant to a mandatory request from a competent government authority.
+
+12. LIABILITY OF THE PARTIES
+
+12.1. Under no circumstances shall the Operator be liable to the User or to third parties whose rights have been infringed as a result of the User’s acts or omissions for: loss of profit; indirect, incidental, punitive, or special damages; loss of data, business reputation, or anticipated savings; or losses arising from the use of, inability to use, or results of using the Service or Responses, irrespective of the legal basis of the claim, whether contract, tort, warranty, or otherwise, even if the Operator has been advised of the possibility of such losses.
+
+12.2. The Operator shall not be liable for any decisions, acts, or omissions of the User based on a Response without the proper independent verification required by this Agreement.
+
+12.3. The Operator shall not be liable for the content, accuracy, completeness, availability, modification, or discontinuation of external Sources outside the Operator’s control, or for any losses arising from the use, modification, or unavailability of such Sources.
+
+12.4. The Operator shall not be liable for non-performance or improper performance of obligations caused by unlawful acts of third parties, including AI Providers, to the extent outside the Operator’s control, provided that the Operator exercised reasonable care in selecting such counterparties.
+
+12.5. The User shall indemnify, defend, and hold harmless the Operator and its officers, employees, affiliates, and contractors from and against any claims, demands, losses, and expenses, including reasonable legal-representation costs, arising from:
+
+• the User’s breach of this Agreement;
+
+• the User’s infringement of third-party rights, including intellectual-property and personal-data rights, when submitting User Content;
+
+• the User’s use of Service Responses without the proper verification required by the Parties’ Agreement; or
+
+• unlawful acts committed using the User’s Account, including where such acts are committed by a third party due to the User’s failure to keep access credentials confidential.
+
+12.6. This obligation shall survive termination of the Agreement, regardless of the reason for termination.
+
+13. FORCE MAJEURE
+
+13.1. The Parties shall be released from liability for full or partial non-performance of their obligations under this Agreement where such non-performance results from force-majeure circumstances, including, without limitation: natural disasters, hostilities, terrorist acts, epidemics, decisions of public authorities, failures in electricity, heating, or water-supply systems, major Internet disruptions, attacks on information infrastructure, and failures or outages of infrastructure or models operated by third-party AI Providers or cloud providers that are beyond the Operator’s control.
+
+13.2. The Party unable to perform its obligations must notify the other Party within a reasonable period.
+
+14. SUSPENSION OF ACCESS AND TERMINATION OF THE AGREEMENT
+
+14.1. The User may stop using the Service at any time by deleting the Account through the relevant function in the personal account.
+
+14.2. The Operator may unilaterally restrict or suspend the User’s access to the Service or terminate this Agreement in full in the following cases:
+
+(a) the User breaches this Agreement;
+
+(b) there are reasonable grounds to suspect unlawful activity;
+
+(c) the User fails to pay for services within the prescribed period;
+
+(d) the Operator receives a lawful request from a competent government authority; or
+
+(e) there is a threat to the security of the Service, other Users, or third parties.
+
+In the cases specified in paragraphs (a) and (c), where possible and where doing so does not create additional risks, the Operator shall notify the User in advance and provide a reasonable period to remedy the breach. Where there is a material security threat or evidence of a serious breach, access may be restricted immediately without prior notice.
+
+14.3. Termination of this Agreement shall not release the User from obligations arising before termination, including the obligation to pay for services already provided and obligations to compensate losses.
+
+16. AMENDMENTS TO THE AGREEMENT
+
+16.1. The Operator may unilaterally amend this Agreement and the Additional Documents. The current version shall be published on the Service website together with its effective date.
+
+16.2. Continued use of the Service after amendments take effect shall constitute acceptance of the revised Agreement. If the User does not agree to the amendments, the User must stop using the Service.
+
+17. DISPUTE RESOLUTION AND GOVERNING LAW
+
+17.1. This Agreement shall be governed by and construed in accordance with the laws of the Republic of Uzbekistan.
+
+17.2. Claims and communications relating to performance of this Agreement shall be sent to the Parties’ email addresses. The Operator shall consider a claim within 30 (thirty) calendar days from the date of receipt.
+
+17.3. The Parties shall take all reasonable measures to resolve, through a pre-trial claims procedure, any disputes or disagreements arising out of or in connection with this Agreement.
+
+17.4. If a dispute cannot be resolved through the claims procedure within the prescribed period, it shall be submitted to the courts at the Operator’s location in accordance with the procedural laws of the Republic of Uzbekistan.
+
+18. MISCELLANEOUS
+
+18.1. If any provision of this Agreement is invalid, the remaining provisions shall remain valid and enforceable.
+
+18.2. The Operator may transfer or assign its rights and obligations under this Agreement to a third party, including in connection with a reorganisation or the sale of the business or any part thereof, by notifying the User.
+
+The User may not transfer or assign rights or obligations under this Agreement to any third party without the Operator’s prior written consent.
+
+18.3. All notices under this Agreement shall be sent by the Operator to the email address specified by the User in this Agreement and shall be deemed received by the User within 24 (twenty-four) hours after dispatch.
+
+18.4. This Agreement shall enter into force on the date the User registers for the Service.
+
+18.5. The following documents form integral parts of this Agreement:
+
+• Privacy Policy;
+
+• Consent to the Processing and Cross-Border Transfer of Personal Data;
+
+• Cookie Policy; and
+
+• any additional terms applicable to particular features, regions, or Plans (collectively, the “Additional Documents”).
+
+In the event of any conflict between this Agreement and an Additional Document, the Additional Document shall prevail to the extent that it governs the relevant specific matter.
+
+18.6. This Agreement, together with the Additional Documents, constitutes the entire agreement between the Parties concerning its subject matter and supersedes all prior arrangements, negotiations, and correspondence between the Parties relating to that subject matter.

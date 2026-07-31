@@ -1,0 +1,59 @@
+SHAXSIY MA’LUMOTLARNI QAYTA ISHLASH VA TRANSCHEGARAVIY UZATISHGA ROZILIK
+
+Men, CiteX foydalanuvchisi, erkin ravishda, o‘z xohish-irodam bilan va o‘z manfaatlarimni ko‘zlab, «IN SCIENCE» MChJga (keyingi o‘rinlarda — «Operator») quyidagi shartlarda shaxsiy ma’lumotlarimni qayta ishlashga rozilik beraman.
+
+1. MA’LUMOTLAR TARKIBI
+
+1.1. Ushbu Rozilik Hisob qaydnomasi ma’lumotlari, aloqa ma’lumotlari, identifikatorlar, tashkilot to‘g‘risidagi ma’lumotlar, So‘rovlar, muloqotlar tarixi, yuklangan materiallar, texnik ma’lumotlar, cookie-fayllar, to‘lov ma’lumotlari va texnik yordam xizmatiga yuborilgan murojaatlar haqidagi ma’lumotlarga tatbiq etiladi.
+
+1.2. Men Servisga yuklaydigan hujjatlar uchinchi shaxslarning shaxsiy ma’lumotlari va maxsus toifadagi ma’lumotlarni o‘z ichiga olishi mumkinligini tushunaman hamda ularni uzatish uchun qonuniy asos mavjudligini tasdiqlayman yoki bunday ma’lumotlarni uzatiladigan materiallardan chiqarib tashlash majburiyatini olaman.
+
+1.3. Men Foydalanuvchi kelishuvi, Maxfiylik siyosati, Cookie Policy va Foydalanuvchi kelishuvining ajralmas qismi bo‘lgan boshqa qo‘shimcha hujjatlarni o‘qib chiqqanimni hamda ularga nisbatan hech qanday e’tiroz yoki shartlarim yo‘qligini tasdiqlayman.
+
+2. MAQSADLAR VA RUXSAT ETILGAN HARAKATLAR
+
+2.1. Qayta ishlash maqsadlari: ro‘yxatdan o‘tkazish; Kelishuvni bajarish; generativ sun’iy intellektdan foydalangan holda qidiruvni amalga oshirish va Javobni shakllantirish; tarixni saqlash; xavfsizlikni ta’minlash; texnik yordam ko‘rsatish; Servis ishining sifatini yaxshilash; qonunchilik talablarini bajarish va Operator huquqlarini himoya qilish. Mazkur maqsadlar Foydalanuvchi kelishuvi va Maxfiylik siyosatida belgilangan maqsadlarga muvofiqdir.
+
+2.2. Men Operator tomonidan shaxsiy ma’lumotlarimga nisbatan quyidagi harakatlarni amalga oshirishga rozilik beraman: yig‘ish, qayd etish, tizimlashtirish, jamlash, saqlash, aniqlashtirish (yangilash, o‘zgartirish), ajratib olish, foydalanish, shaxssizlantirish, bloklash, qayta ishlovchilarga uzatish, o‘chirish va yo‘q qilish, shuningdek avtomatlashtirilgan va aralash usulda qayta ishlash.
+
+2.3. Men yuklaydigan hujjatlarga nisbatan matnni ajratib olish, bo‘laklarga ajratish, vektorli tasvirlarni yaratish, indekslash, qidirish hamda Javobni shakllantirish maqsadida tegishli bo‘laklarni sun’iy intellekt modeli kontekstiga vaqtincha kiritish amalga oshirilishi mumkinligini tushunaman va bunga rozilik beraman.
+
+3. TRANSCHEGARAVIY UZATISH
+
+3.1. Men shaxsiy ma’lumotlarimning minimal zarur qismini AI-modellar, bulutli infratuzilma, monitoring, kommunikatsiyalar va texnik yordam xizmatlarining xorijiy yetkazib beruvchilariga — AI-provayderlarga hamda Maxfiylik siyosatida ko‘rsatilgan boshqa oluvchilarga uzatishga alohida rozilik beraman.
+
+3.2. Men bunday uzatish So‘rovim mazmunini, Manbaning yoki yuklangan hujjatning tegishli bo‘laklarini, texnik ko‘rsatmalarni hamda texnik nosozliklarni bartaraf etish uchun zarur bo‘lgan xatolar haqidagi ma’lumotlarni o‘z ichiga olishi mumkinligini tushunaman.
+
+3.3. Menga ma’lumki, Operator uzatiladigan ma’lumotlar hajmini minimallashtirish, psevdonimlashtirish, kirishni cheklash, oluvchilar bilan maxfiylik bo‘yicha shartnomaviy kafolatlarni belgilash, shuningdek texnik va tijorat jihatidan imkon bo‘lgan hollarda ma’lumotlardan modellarni qo‘shimcha o‘qitish uchun foydalanilmaydigan API rejimlarini qo‘llaydi.
+
+4. AMAL QILISH MUDDATI VA ROZILIKNI QAYTARIB OLISH TARTIBI
+
+4.1. Ushbu Rozilik qayta ishlash maqsadiga erishilgunga, Hisob qaydnomasi o‘chirilgunga, tegishli ma’lumotlarni saqlash muddati tugagunga yoki tegishli qayta ishlash amaliyotiga nisbatan Rozilik qaytarib olingunga qadar — qaysi biri oldin yuz bersa, o‘sha vaqtgacha amal qiladi.
+
+4.2. Rozilikni qaytarib olish Hisob qaydnomasi sozlamalari orqali yuboriladi. Men Rozilikni qaytarib olish tegishli qayta ishlash ob’yektiv ravishda zarur bo‘lgan Servis funksiyasini taqdim etishni imkonsiz qilib qo‘yishi mumkinligini tushunaman.
+
+4.3. Shaxsiy ma’lumotlarni qayta ishlash Rozilik qaytarib olinganidan keyin ham O‘zbekiston Respublikasi qonunchiligida bevosita nazarda tutilgan hollarda yoki Operator huquqlarini himoya qilish va nizoni ko‘rib chiqish uchun zarur bo‘lsa, Maxfiylik siyosatiga muvofiq davom ettirilishi mumkin.
+
+5. SHAXSIY MA’LUMOTLAR SUBYEKTINING TASDIQLARI
+
+Rozilik belgisini qo‘yish orqali men quyidagilarni tasdiqlayman:
+
+  • menga Operator, qayta ishlash maqsadlari, ma’lumotlar tarkibi, oluvchilar, saqlash muddatlari va huquqlarim haqida ma’lumot berilgan;
+
+  • men CiteX Foydalanuvchi kelishuvi va Maxfiylik siyosati bilan tanishganman;
+
+  • men ma’lumotlarni Internet tarmog‘i orqali va xorijiy xizmat ko‘rsatuvchilarga uzatish bilan bog‘liq xavflarni tushunaman;
+
+  • men uchinchi shaxslarning shaxsiy ma’lumotlarini ularni uzatish uchun qonuniy asos bo‘lmasa, Servisga yuklamayman;
+
+  • men ushbu Rozilikni istalgan vaqtda 4-bo‘limda ko‘rsatilgan tartibda qaytarib olishim mumkin;
+
+  • men Servisdan mustaqil foydalanish uchun zarur yoshga yetganman yoki voyaga yetmagan foydalanuvchi bo‘lsam, qonuniy vakilimning xabardorligi va ishtiroki bilan harakat qilaman.
+
+6. ROZILIKNI ELEKTRON QAYD ETISH
+
+6.1. Rozilik alohida, oldindan belgilanmagan katakchaga (checkbox) faol belgi qo‘yish orqali beriladi. Operator berilgan rozilikning faktini va mazmunini tasdiqlash uchun zarur bo‘lgan sana, vaqt, Rozilik matnining versiyasi, Hisob qaydnomasi yoki sessiya identifikatori, IP-manzil va boshqa ma’lumotlarni saqlaydi.
+
+Tavsiya etiladigan checkbox matni: «Men Maxfiylik siyosati bilan tanishdim va CiteX ishlashi uchun shaxsiy ma’lumotlarimni qayta ishlash hamda transchegaraviy uzatishga alohida rozilik beraman».
+
+6.2. Marketing xabarlarini olishga va cookie-fayllarning majburiy bo‘lmagan toifalaridan foydalanishga rozilik ushbu Rozilikdan alohida belgilar orqali rasmiylashtiriladi hamda Servisning bazaviy funksiyalaridan ro‘yxatdan o‘tish yoki foydalanish sharti hisoblanmaydi.
